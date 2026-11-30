@@ -115,7 +115,7 @@ for (const mode of ['br', 'res']) {
   }
 }
 const brRoles = Object.fromEntries(meta.modes.br.roles.map(role => [role.key, role]));
-assert(brRoles.close.pickId === 'br-iso' && brRoles.close.alternativeIds.join() === 'br-vel,br-striga', 'BR close group must be ISO (pick, Nov 28) plus VEL and Striga');
+assert(brRoles.close.pickId === 'br-vel' && brRoles.close.alternativeIds.join() === 'br-iso,br-striga', 'BR close group must be VEL (pick, Nov 30) plus ISO and Striga');
 assert(brRoles.long.pickId === 'br-cronen' && brRoles.long.alternativeIds.join() === 'br-squall', 'Cronen Osprey stays the pick with the Cronen Squall as its alternative (Nov 19)');
 assert(brRoles.support.pickId === 'br-han' && brRoles.support.alternativeIds.length === 0, 'Han stays a pick with no alternatives');
 assert(brRoles.legacy.pickId === 'br-voyak' && brRoles.legacy.alternativeIds.length === 0, 'Voyak stays a pick with no alternatives');
@@ -126,21 +126,21 @@ const vel = byId.get('br-vel');
 assert(vel.counterpoint.startsWith('DISAGREEMENT') && vel.sourceIds.includes('hisoka-vod-direct') && vel.sourceIds.includes('swagg-vel-comfort'), 'VEL disagreement and Hisoka/Swagg sources must stay');
 for (const id of ['br-iso']) {
   const card = byId.get(id);
-  assert(card.confidence === 'Emerging' && card.placement === 'pick' && card.modeUnlabeled === true, `${id}: Emerging pick stays mode-unverified (Nov 28)`);
-  assert(card.observed.n === 10 && card.observed.total === 22 && card.observed.names.length === 10, `${id}: ISO sample is 10/22 named pros (Nov 28)`);
+  assert(card.confidence === 'Emerging' && card.placement === 'alternative' && card.modeUnlabeled === true, `${id}: Emerging alternative stays mode-unverified (Nov 30)`);
+  assert(card.observed.n === 8 && card.observed.total === 22 && card.observed.names.length === 8, `${id}: ISO sample is 8/22 named pros (Nov 30)`);
   assert(Array.isArray(card.builds) && card.builds.length > 0, `${id}: show the sourced build`);
   assert(card.builds.every(build => build.mode === 'unverified'), `${id}: do not assign a mode the source did not`);
 }
 const striga = byId.get('br-striga');
 assert(striga.confidence === 'Emerging' && striga.placement === 'alternative' && striga.modeUnlabeled === true, 'Striga is an Emerging, mode-flagged alternative (Nov 12 evening)');
-assert(striga.observed.n === 6 && striga.observed.names.length === 6, 'Striga sample is 6 named pros (Nov 28)');
-assert(vel.confidence === 'Emerging' && vel.placement === 'alternative' && vel.modeUnlabeled === true && vel.observed.n === 8 && vel.observed.total === 22 && vel.observed.names.length === 8, 'VEL is the Emerging, mode-unverified close alternative at 8/22 (Nov 28)');
-assert(byId.get('br-squall').confidence === 'Testing' && byId.get('br-squall').observed.n === 1 && byId.get('br-cronen').observed.n === 18, 'Squall Testing 1/22, Osprey 18/22 (Nov 28)');
+assert(striga.observed.n === 4 && striga.observed.names.length === 4, 'Striga sample is 4 named pros (Nov 30)');
+assert(vel.confidence === 'Emerging' && vel.placement === 'pick' && vel.modeUnlabeled === true && vel.observed.n === 12 && vel.observed.total === 22 && vel.observed.names.length === 12, 'VEL is the Emerging, mode-unverified close pick at 12/22 (Nov 30)');
+assert(byId.get('br-squall').confidence === 'Testing' && byId.get('br-squall').observed.n === 3 && byId.get('br-cronen').observed.n === 15, 'Squall Testing 3/22, Osprey 15/22 (Nov 30)');
 assert(striga.builds.slice(0, 2).every(build => build.evidenceType === 'PRO' && build.complete === true), 'Striga pro builds lead the tabs');
 assert(striga.builds.find(build => build.id === 'striga-shifty').mode.startsWith('Resurgence'), 'Shifty build keeps its Resurgence event label');
 const buildOrder = {
-  'br-vel': ['vel-hisoka-direct', 'vel-spam', 'vel-codmunity'],
-  'br-iso': ['iso-kenner', 'iso-biffle', 'iso-codmunity'],
+  'br-vel': ['vel-shifty', 'vel-spam', 'vel-codmunity'],
+  'br-iso': ['iso-jboned', 'iso-biffle', 'iso-codmunity'],
   'br-han': ['han-metaphor', 'han-hisoka-partial', 'han-codmunity'],
   'br-striga': ['striga-almond', 'striga-shifty', 'striga-codmunity'],
   'br-cronen': ['cronen-spam'],
@@ -151,10 +151,12 @@ const buildOrder = {
 };
 const buildSlots = {
   'vel-hisoka-direct': ['Barrel:VB-46 Series 11', 'Muzzle:FSS Crackdown', 'Laser:Schlager VISIV-5', 'Stock:EXP U-Turn Stock', 'Unknown equipped slot:'],
+  'vel-shifty': ['Barrel:VB-46 Series 11', 'Muzzle:FSS Crackdown', 'Stock:EXP U-Turn Stock', 'Magazine:60 Round Drum', 'Laser:Schlager VISIV-5'],
   'vel-spam': ['Barrel:VB-46 Series 11', 'Muzzle:212 LC40 Comp', 'Stock:EXP U-Turn Stock', 'Rear Grip:V46 R-Skel Grip', 'Ammunition:4.6x30mm High Velocity'],
   'vel-codmunity': ['Muzzle:TA TacPro-56', 'Barrel:RV-B v2 Barrel', 'Underbarrel:FSS Fireline Grip', 'Stock:EXP U-Turn Stock', 'Ammunition:4.6x30mm High Velocity'],
   'iso-biffle': ['Barrel:ZLR Carbon-900', 'Stock:Demo Kilo90 Stock', 'Rear Grip:Demo STP-1', 'Ammunition:9mm Parabellum Overpressured', 'Magazine:40 Round Mag'],
   'iso-kenner': ['Barrel:ZLR Carbon-900', 'Muzzle:FSS Crackdown', 'Stock:EXP G2-44 Stock', 'Magazine:40 Round Mag', 'Ammunition:9mm Parabellum Overpressured'],
+  'iso-jboned': ['Barrel:ZLR Carbon-900', 'Muzzle:FSS Crackdown', 'Stock:EXP G2-44 Stock', 'Rear Grip:Demo STP-1', 'Magazine:40 Round Mag'],
   'iso-codmunity': ['Barrel:ZLR Mag-Z 9"', 'Magazine:40 Round Mag', 'Rear Grip:Demo STP-1', 'Stock:EXP G2-44 Stock', 'Ammunition:9mm Parabellum High Velocity'],
   'han-metaphor': ['Barrel:SA H86 465mm', 'Muzzle:FSS IS300 Heavy Silencer', 'Optic:Locus PX3 Canted Rifle Scope', 'Ammunition:5.56 NATO High Velocity', 'Magazine:45 Round Mag'],
   'han-hisoka-partial': ['Barrel:SA H86 465mm', 'Muzzle:TZL-110 V1', 'Optic:Slimline Elite', 'Stock:FR4 Retractable Stock', 'Unknown equipped slot:'],
@@ -178,7 +180,8 @@ for (const [id, order] of Object.entries(buildOrder)) {
     assert(actual.join('|') === buildSlots[build.id].join('|'), `${id} ${build.id}: attachment not in the sourced build`);
   }
 }
-assert(byId.get('br-vel').builds[0].evidenceType === 'PRO' && byId.get('br-vel').builds[0].mode === 'BR', 'VEL pro build stays first');
+assert(byId.get('br-vel').builds[0].evidenceType === 'PRO' && byId.get('br-vel').builds[0].complete === true, 'VEL pro build stays first (Shifty X gunsmith, consensus 5/5, Nov 30)');
+assert(byId.get('br-vel').builds[0].note.includes('Hajin BR gunsmith') && byId.get('br-vel').sourceIds.includes('hisoka-vod-direct'), 'Hisoka BR gunsmith stays cited as the VEL variant (Nov 30)');
 assert(byId.get('br-voyak').builds.length === 0 && byId.get('br-voyak').build.attachments.length === 0, 'Voyak stays without a verified current build');
 assert(byId.get('br-vel').builds.find(build => build.id === 'vel-spam').note.includes('LM Combat Grip'), 'VEL rear-grip variant stays in the note');
 assert(byId.get('br-cronen').builds[0].note.includes('FSS Fireline Grip'), 'Cronen variant stays in the note');
@@ -187,7 +190,8 @@ assert(byId.get('br-iso').sourceIds.includes('codmunity-iso-catalog'), 'Demo Kil
 assert(byId.get('br-han').builds[0].evidenceType === 'PRO' && byId.get('br-han').builds[0].mode.startsWith('BR'), 'Metaphor Han 86 pro build leads (Nov 24)');
 assert(byId.get('br-iso').evidenceTags.includes('CALC') && byId.get('br-iso').evidenceTags.includes('AGG'), 'ISO needs CALC and AGG');
 assert(byId.get('br-striga').evidenceTags.includes('CALC'), 'Striga needs CALC');
-assert(meta.changelog[0].date === 'Nov 28, 2026 · morning ET' && meta.changelog[0].title === 'ISO Nightshade back to the close-range pick', 'Nov 28 morning ISO entry must lead');
+assert(meta.changelog[0].date === 'Nov 30, 2026 · morning ET' && meta.changelog[0].title === 'VEL 46 takes the close-range pick', 'Nov 30 morning VEL entry must lead');
+assert(meta.changelog.some(entry => entry.date === 'Nov 28, 2026 · morning ET' && entry.title === 'ISO Nightshade back to the close-range pick'), 'Nov 28 ISO entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 27, 2026 · morning ET' && entry.title === 'VEL 46 retakes the close-range pick; Squall users move to the Osprey'), 'Nov 27 VEL entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 24, 2026 · morning ET' && entry.title === 'ISO Nightshade takes the close-range pick'), 'Nov 24 ISO entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 19, 2026 · morning ET' && entry.title === 'Cronen Squall added as long-range alternative'), 'Nov 19 Squall entry must remain');

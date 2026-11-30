@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "project": "Warzone Meta",
-  "snapshotDate": "2026-11-28",
-  "updatedLabel": "Nov 28, 2026 · morning ET",
-  "researchedWindow": "Nov 6, 2026 · afternoon data audit · reads through ~2:26 p.m. ET; TTK tables re-read Nov 7, ~8:20 a.m. ET; sniper role read Nov 7, late morning ET; Kitted usage re-read Nov 10, ~10:00 a.m. ET; Striga X posts and Kitted re-read Nov 12, ~6:40 p.m. ET; Kitted and top-50 X sweep re-read Nov 13, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 15, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 16, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 19, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 24, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 27, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 28, ~10:00 a.m. ET",
+  "snapshotDate": "2026-11-30",
+  "updatedLabel": "Nov 30, 2026 · morning ET",
+  "researchedWindow": "Nov 6, 2026 · afternoon data audit · reads through ~2:26 p.m. ET; TTK tables re-read Nov 7, ~8:20 a.m. ET; sniper role read Nov 7, late morning ET; Kitted usage re-read Nov 10, ~10:00 a.m. ET; Striga X posts and Kitted re-read Nov 12, ~6:40 p.m. ET; Kitted and top-50 X sweep re-read Nov 13, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 15, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 16, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 19, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 24, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 27, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 28, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 30, ~10:00 a.m. ET",
   "patch": "MW4 / Season 1",
   "season": "Hajin Conflict · Season 1",
   "launch": "Nov 6, 2026 · 12:00 a.m. ET",
@@ -45,9 +45,9 @@
       "id": "kitted-panel",
       "label": "Kitted · rolling use panel",
       "kind": "OBSERVED-USE",
-      "date": "Nov 28 · 8:38 a.m. ET",
+      "date": "Nov 30 · 7:35 a.m. ET",
       "url": "https://kitted.gg/meta/most-used-weapons",
-      "note": "22 tracked players eligible under rolling 14-day method (canonical CSV as_of 8:38 a.m. ET Nov 28; 23 on Nov 27). No mode split."
+      "note": "22 tracked players eligible under rolling 14-day method (canonical CSV as_of 7:35 a.m. ET Nov 30; 23 on Nov 29). EmSage and HalloWFR left the panel; Ryda joined. No mode split."
     },
     {
       "id": "kitted-method",
@@ -69,9 +69,9 @@
       "id": "kitted-cronen",
       "label": "Cronen Osprey · individual reports",
       "kind": "OBSERVED-USE",
-      "date": "Nov 28 · 8:38 a.m. ET",
+      "date": "Nov 30 · 7:35 a.m. ET",
       "url": "https://kitted.gg/loadout/cronen-osprey",
-      "note": "18 of 22 tracked pros: Aydan, Biffle, Metaphor, FifaKill, Repullze, GalaxyWZ, Hisoka, Adriann, Newbz, Lenun, Ketchup, EmSage, Krinkz, HalloWFR, Kenner, Melvn, FLS (17 named on the page). Symfuhny, spam, HusKerrs, Dongy and Jukeyz also show the Osprey on their own pages (Nov 26–28)."
+      "note": "15 of 22 tracked pros: Aydan, Biffle, Metaphor, FifaKill, Repullze, Hisoka, Newbz, Dongy, Lenun, Ketchup, Krinkz, jboned, Kenner, Melvn, FLS. IO-556 Tac 18\", FSS IS300 and Locus PX3 15/15. Symfuhny, spam, HusKerrs, Jukeyz and HalloWFR also show the Osprey on their own pages (Nov 29–30)."
     },
     {
       "id": "kitted-vel",
@@ -517,9 +517,9 @@
       "id": "kitted-striga",
       "label": "Wz.55 Striga · Kitted pro runners",
       "kind": "OBSERVED-USE",
-      "date": "Nov 28 · 8:38 a.m. ET",
+      "date": "Nov 30 · 7:35 a.m. ET",
       "url": "https://kitted.gg/loadout/wz55-striga",
-      "note": "4 of 22 tracked pros: Aydan, JoeWo, Hisoka, Melvn. Metaphor moved to Osprey + VEL (Nov 27). bbreadman and Jukeyz show the Striga on their own pages (Nov 27)."
+      "note": "2 of 22 tracked pros: JoeWo, Melvn. Aydan moved to the VEL and FifaKill to the ISO (Nov 29–30). bbreadman (Nov 29) and Jukeyz (Nov 30) show the Striga on their own pages but are not counted."
     },
     {
       "id": "kitted-vel-nov13",
@@ -565,9 +565,9 @@
       "id": "kitted-squall",
       "label": "Cronen Squall · Kitted pro runners",
       "kind": "OBSERVED-USE",
-      "date": "Nov 28 · 8:38 a.m. ET (page dated Nov 27)",
+      "date": "Nov 30 · 7:35 a.m. ET",
       "url": "https://kitted.gg/loadout/cronen-squall",
-      "note": "1 of 22 tracked pros: ScummN. bbreadman’s own page (Nov 27) also shows the Squall but he is not counted (2 at most). Previously ran it: Hisoka (Nov 26), Newbz, GalaxyWZ (Nov 25), Biffle (Nov 24), Apathy (Nov 22)."
+      "note": "3 of 22 tracked pros: GalaxyWZ, ScummN, Ryda (new to the panel, Nov 29). FJX Sypher 27\" 2/3. bbreadman’s own page (Nov 29) also shows the Squall but he is not counted (4 at most)."
     },
     {
       "id": "kitted-apathy-squall",
@@ -704,14 +704,46 @@
       "date": "read Nov 28, 2026 · ~10:00 a.m. ET",
       "url": "https://kitted.gg/streamers",
       "note": "Own pages: Kenner VEL → ISO (Nov 28); Repullze VEL → ISO (Nov 27); Ketchup Osprey + ISO (Nov 27, newly counted); Hisoka VEL → Striga (Nov 27); JoeWo VEL → Striga (Nov 27); Metaphor Han 86 + Striga → Osprey + VEL (Nov 27); ShiftyTV MCW + VEL (Nov 28)."
+    },
+    {
+      "id": "kitted-vel-nov30",
+      "label": "VEL 46 · Kitted pro runners",
+      "kind": "OBSERVED-USE",
+      "date": "Nov 30 · 7:35 a.m. ET",
+      "url": "https://kitted.gg/loadout/vel-46",
+      "note": "12 of 22 tracked pros: Swagg, Aydan, Metaphor, GalaxyWZ, Hisoka, ScummN, ShiftyTV, Newbz, Dongy, Ryda, Krinkz, Kenner. VB-46 Series 11 8/12, FSS Crackdown 6/12, EXP U-Turn Stock 6/12, 60 Round Drum 4/12, Schlager Visiv-5 3/12. Swagg’s listed VEL build shows Osprey parts and Krinkz’s lists parts that are not VEL 46 attachments, so 10 have a clean VEL build. HusKerrs, spam, Symfuhny and HalloWFR also show the VEL on their own pages."
+    },
+    {
+      "id": "kitted-iso-nov30",
+      "label": "ISO Nightshade · Kitted pro runners",
+      "kind": "OBSERVED-USE",
+      "date": "Nov 30 · 7:35 a.m. ET",
+      "url": "https://kitted.gg/loadout/iso-nightshade",
+      "note": "8 of 22 tracked pros: Biffle, FifaKill, Repullze, Adriann, Lenun, Ketchup, jboned, FLS. ZLR Carbon-900 8/8, 40 Round Mag 6/8, Demo STP-1 5/8, EXP G2-44 Stock 4/8, FSS Crackdown 3/8. Previously ran it: Kenner (Nov 29, now VEL). Apathy, TeePee and EmSage show the ISO on their own pages but are not counted."
+    },
+    {
+      "id": "kitted-switches-nov30",
+      "label": "Kitted · individual pro pages (switches)",
+      "kind": "OBSERVED-USE",
+      "date": "read Nov 30, 2026 · ~10:00 a.m. ET",
+      "url": "https://kitted.gg/streamers",
+      "note": "Own pages: Kenner ISO → VEL (Nov 29; his history shows both guns on Nov 29); Krinkz ISO → VEL (Nov 29); Aydan Striga → VEL (Nov 29); Ryda Squall + VEL (Nov 29, new to the panel); Hisoka VEL re-confirmed (Nov 30); FifaKill → ISO (Kitted, Nov 30); Adriann → Mosin + ISO (Nov 29). Counting own pages: VEL 17, ISO 11."
+    },
+    {
+      "id": "kitted-jboned-iso",
+      "label": "jboned · ISO Nightshade build",
+      "kind": "OBSERVED-USE",
+      "date": "confirmed Nov 28",
+      "url": "https://kitted.gg/streamer/jboned",
+      "note": "ZLR Carbon-900, FSS Crackdown, EXP G2-44 Stock, Demo STP-1, 40 Round Mag; paired with the Cronen Osprey. Matches Kitted’s most-run ISO part in every slot (Nov 30). FLS (Nov 29) runs it with an XRK Herder 40 instead of the Crackdown."
     }
   ],
   "sample": {
-    "label": "Kitted rolling panel · Nov 28",
+    "label": "Kitted rolling panel · Nov 30",
     "n": 22,
     "total": 22,
     "trackedTotal": 50,
-    "note": "22 tracked streamers qualified under Kitted’s 14-day rule as of 8:38 a.m. ET Nov 28. Not a performance-roster denominator; no population pick rate or mode-specific share is inferred.",
+    "note": "22 tracked streamers qualified under Kitted’s 14-day rule as of 7:35 a.m. ET Nov 30. Not a performance-roster denominator; no population pick rate or mode-specific share is inferred.",
     "sourceIds": [
       "kitted-panel",
       "kitted-method"
@@ -731,42 +763,39 @@
           "role": "Long range · candidate, not map-verified",
           "weapon": "Cronen Osprey",
           "confidence": "Emerging",
-          "summary": "18 of 22 tracked pros on Kitted Nov 28, the most-run gun by eight.",
+          "summary": "15 of 22 tracked pros on Kitted Nov 30, the most-run gun by three.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only",
           "observed": {
-            "n": 18,
+            "n": 15,
             "total": 22,
             "names": [
               "Lenun (roster)",
               "FifaKill (roster)",
               "Aydan (roster)",
-              "HalloWFR (roster)",
               "Kenner (roster)",
-              "EmSage (roster)",
               "FLS (roster)",
               "Newbz (roster)",
               "Melvn (roster)",
               "Hisoka (roster)",
               "Metaphor (roster)",
+              "Dongy (roster)",
               "Biffle",
-              "GalaxyWZ",
-              "Adriann",
               "Repullze",
               "Ketchup",
               "Krinkz",
-              "Apathy"
+              "jboned"
             ],
-            "date": "2026-11-28",
-            "dateLabel": "Kitted Nov 28",
-            "caveat": "Kitted CSV counts 18/22 at 8:38 a.m. ET Nov 28 (15/23 Nov 27); the page names 17, Apathy’s own page (Nov 27) is the 18th. In: Hisoka, Metaphor, Repullze, Ketchup (Nov 27). Symfuhny, spam, HusKerrs, Dongy and Jukeyz also show the Osprey on their own pages but are not counted. Rolling 14-day panel, no map/mode tag.",
+            "date": "2026-11-30",
+            "dateLabel": "Kitted Nov 30",
+            "caveat": "Kitted CSV counts 15/22 at 7:35 a.m. ET Nov 30 (18/23 Nov 29). Off it: Adriann (Mosin + ISO, Nov 29); EmSage and HalloWFR left the panel. Symfuhny, spam, HusKerrs, Jukeyz and HalloWFR also show the Osprey on their own pages but are not counted. IO-556 Tac 18\", FSS IS300 and Locus PX3 on all 15. Rolling 14-day panel, no map/mode tag.",
             "sourceIds": [
               "kitted-cronen",
-              "kitted-switches-nov28",
+              "kitted-switches-nov30",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "18 / 22 tracked pros · Kitted Nov 28"
+            "display": "15 / 22 tracked pros · Kitted Nov 30"
           },
           "build": {
             "owner": "Spam",
@@ -828,7 +857,8 @@
             "wzstats",
             "wzl",
             "kitted-switches-nov27",
-            "kitted-switches-nov28"
+            "kitted-switches-nov28",
+            "kitted-switches-nov30"
           ],
           "unlock": "Battle Pass tier 16",
           "fullSummary": "Clears the current-gun registry and five-part MW4 compatibility gate. One roster pro plus one supplemental current report; Hajin/Zodiac proof remains absent.",
@@ -909,25 +939,27 @@
           "whenToPick": "Same Cronen parts as the Osprey at a slower fire rate; JGOD calcs it flat to 40m but slower far out.",
           "weapon": "Cronen Squall",
           "confidence": "Testing",
-          "summary": "1 of 22 tracked pros on Kitted Nov 28 (5/25 Nov 24); its runners moved to the Osprey.",
+          "summary": "3 of 22 tracked pros on Kitted Nov 30 (1/22 Nov 28); Ryda joined the panel on it.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds",
           "observed": {
-            "n": 1,
+            "n": 3,
             "total": 22,
             "names": [
-              "ScummN"
+              "Ryda (roster)",
+              "ScummN",
+              "GalaxyWZ"
             ],
-            "date": "2026-11-28",
-            "dateLabel": "Kitted Nov 28",
-            "caveat": "Kitted lists 1/22 at 8:38 a.m. ET Nov 28 (5/25 Nov 24). bbreadman’s own page (Nov 27) shows Squall + Striga but he is not counted (2 at most). Off it: Biffle, GalaxyWZ, Newbz, HusKerrs (now Osprey), Hisoka (Osprey + Striga). Rolling 14-day panel, no map/mode tag.",
+            "date": "2026-11-30",
+            "dateLabel": "Kitted Nov 30",
+            "caveat": "Kitted lists 3/22 at 7:35 a.m. ET Nov 30 (2/23 Nov 29): GalaxyWZ (Nov 28), ScummN, Ryda (Nov 29). bbreadman’s own page (Nov 29) shows Squall + Striga but he is not counted (4 at most). Rolling 14-day panel, no map/mode tag.",
             "sourceIds": [
               "kitted-squall",
               "kitted-switches-nov27",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "1 / 22 tracked pros · Kitted Nov 28"
+            "display": "3 / 22 tracked pros · Kitted Nov 30"
           },
           "build": null,
           "test": {
@@ -939,7 +971,7 @@
               "codmunity-ttk"
             ]
           },
-          "counterpoint": "Well below the pick bar: Osprey 18/22 vs Squall 1/22 on Kitted (Nov 28). Biffle, GalaxyWZ, Newbz, HusKerrs and Hisoka have all left it since Nov 24. The HusKerrs build below is his Nov 23 record. No X gunsmith post or tournament-tagged build.",
+          "counterpoint": "Well below the pick bar: Osprey 15/22 vs Squall 3/22 on Kitted (Nov 30). Biffle, Newbz, HusKerrs and Hisoka have all left it since Nov 24. The HusKerrs build below is his Nov 23 record. No X gunsmith post or tournament-tagged build.",
           "sourceIds": [
             "kitted-squall",
             "kitted-apathy-squall",
@@ -996,40 +1028,44 @@
         },
         {
           "id": "br-vel",
-          "role": "Close range · alternative",
+          "role": "Close range · candidate, not map-verified",
           "weapon": "VEL 46",
           "confidence": "Emerging",
-          "summary": "8 of 22 tracked pros on Kitted Nov 28 (10/23 Nov 27); Kenner and Repullze moved back to the ISO.",
+          "summary": "12 of 22 tracked pros on Kitted Nov 30, #1 close; Kenner, Krinkz and Aydan switched in Nov 29.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds · mode unverified",
           "observed": {
-            "n": 8,
+            "n": 12,
             "total": 22,
             "names": [
               "Newbz (roster)",
-              "HalloWFR (roster)",
               "Metaphor (roster)",
               "Shifty (roster)",
-              "Adriann",
+              "Hisoka (roster)",
+              "Dongy (roster)",
+              "Aydan (roster)",
+              "Kenner (roster)",
+              "Ryda (roster)",
               "GalaxyWZ",
               "Swagg",
-              "ScummN"
+              "ScummN",
+              "Krinkz"
             ],
-            "date": "2026-11-28",
-            "dateLabel": "Kitted Nov 28",
-            "caveat": "Kitted CSV counts 8/22 at 8:38 a.m. ET Nov 28 (10/23 Nov 27). Off it: Kenner (ISO, Nov 28), Repullze (ISO), Hisoka and JoeWo (Striga, Nov 27). In: Metaphor (Nov 27), ShiftyTV (Nov 28; also on X Nov 27). HusKerrs, spam and Symfuhny show the VEL on their own pages but are not counted (11 at most); Swagg’s listed VEL build shows Osprey parts; HalloWFR last confirmed Nov 17. Rolling panel, no map/mode tag.",
+            "date": "2026-11-30",
+            "dateLabel": "Kitted Nov 30",
+            "caveat": "Kitted CSV counts 12/22 at 7:35 a.m. ET Nov 30 (9/23 Nov 29, 8/22 Nov 28). In on their own pages: Kenner and Krinkz from the ISO, Aydan from the Striga (all Nov 29), Ryda new to the panel (Nov 29). Swagg’s listed VEL build shows Osprey parts and Krinkz’s shows parts that aren’t VEL attachments, so 10 have a clean VEL build. HusKerrs, spam, Symfuhny and HalloWFR also show it on their own pages (17 on own pages vs ISO 11). Rolling panel, no map/mode tag.",
             "sourceIds": [
-              "kitted-vel-nov28",
-              "kitted-switches-nov28",
+              "kitted-vel-nov30",
+              "kitted-switches-nov30",
               "shifty-vel-nov27",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "8 / 22 tracked pros · Kitted Nov 28"
+            "display": "12 / 22 tracked pros · Kitted Nov 30"
           },
           "build": {
-            "owner": "Hisoka",
-            "kind": "Individual reported MW4 build · matches Kitted VEL consensus 5/5",
+            "owner": "Shifty",
+            "kind": "Pro gunsmith screenshot (X) · matches Kitted VEL consensus 5/5",
             "legacy": false,
             "status": "5 current MW4 parts · one individual set",
             "attachments": [
@@ -1042,23 +1078,23 @@
                 "name": "FSS Crackdown"
               },
               {
-                "slot": "Laser",
-                "name": "Schlager VISIV-5"
-              },
-              {
                 "slot": "Stock",
                 "name": "EXP U-Turn Stock"
               },
               {
-                "slot": "Ammunition",
-                "name": "4.6x30mm High Velocity"
+                "slot": "Magazine",
+                "name": "60 Round Drum"
+              },
+              {
+                "slot": "Laser",
+                "name": "Schlager VISIV-5"
               }
             ],
-            "note": "Hisoka’s five current MW4 parts (confirmed Nov 26), which match Kitted’s most-run VEL part in every slot. Spam’s build is a separate tab.",
+            "note": "Shifty’s five parts read off his Nov 27 X gunsmith screenshot, which match Kitted’s most-run VEL part in every slot (Nov 30). Aydan’s Kitted page (Nov 29) shows the same five. Hisoka runs it with 4.6x30mm High Velocity instead of the drum.",
             "sourceIds": [
-              "kitted-hisoka-vel-nov26",
-              "kitted-vel-nov27",
-              "hisoka-vod-direct"
+              "shifty-vel-nov27",
+              "kitted-vel-nov30",
+              "kitted-hisoka-vel-nov26"
             ]
           },
           "test": {
@@ -1069,7 +1105,7 @@
               "jgod"
             ]
           },
-          "counterpoint": "DISAGREEMENT · Below the pick bar on Kitted: ISO 10/22 vs VEL 8/22 (Nov 28), though own pages put them close to even. CODMunity’s calculator has the VEL slightly faster than the ISO in every band; JGOD’s launch calc favors the ISO inside 15m. WZStats (Nov 28) ranks the VEL #3 close; WarzoneLoadout #2. Only VEL part above 2/8 on Kitted is the VB-46 Series 11 (5/8).",
+          "counterpoint": "DISAGREEMENT · Pick rests on Kitted pro use: VEL 12/22 vs ISO 8/22 (Nov 30), and 17 vs 11 on pros’ own pages. CODMunity’s calculator (updated Nov 30) also has the VEL slightly faster than the ISO in every band (567 vs 585 ms at 0–10m); JGOD’s launch calc favors the ISO inside 15m. Aggregators disagree: WZStats (Nov 30) still ranks the ISO #1 close and the VEL #3; WarzoneLoadout (Nov 25) has the Striga #1. Kenner has switched between the ISO and VEL four times since Nov 21. Kitted’s panel has no map/mode tag.",
           "sourceIds": [
             "official",
             "mw4-launch",
@@ -1097,11 +1133,13 @@
             "kitted-switches-nov27",
             "kitted-vel-nov28",
             "kitted-switches-nov28",
-            "shifty-vel-nov27"
+            "shifty-vel-nov27",
+            "kitted-vel-nov30",
+            "kitted-switches-nov30"
           ],
-          "fullSummary": "Emerging close-range alternative after leading pro use Nov 25–27. A direct Hisoka VEL gunsmith is confirmed in Hajin BR, and Shifty posted a VEL gunsmith on X Nov 27 with the same four parts plus a 60 Round Drum. Mode unverified.",
+          "fullSummary": "Emerging close-range pick on pro adoption: Kitted’s #1 close-range gun at 12/22 (Nov 30), four ahead of the ISO. The most-run VEL parts are exactly the five on Shifty’s Nov 27 X gunsmith (VB-46 Series 11, FSS Crackdown, EXP U-Turn Stock, 60 Round Drum, Schlager Visiv-5); Aydan runs the same set. Hisoka’s Hajin BR gunsmith shows four of them. Mode unverified.",
           "roleKey": "close",
-          "placement": "alternative",
+          "placement": "pick",
           "evidenceTags": [
             "PRO",
             "CALC",
@@ -1109,17 +1147,17 @@
           ],
           "builds": [
             {
-              "id": "vel-hisoka-direct",
+              "id": "vel-shifty",
               "label": "VEL Build 1",
-              "sourceName": "Hisoka · direct gunsmith (Nov 6 footage)",
-              "url": "https://www.twitch.tv/videos/2920543019?t=8h23m52s",
-              "date": "2026-11-06",
-              "dateBasis": "Footage time: Nov 6, 12:26:36 a.m. ET",
+              "sourceName": "Shifty · X gunsmith screenshot (consensus match)",
+              "url": "https://x.com/ShiftyTV_/status/2126469403868836172",
+              "date": "2026-11-27",
+              "dateBasis": "Post time: Nov 27, 7:13 p.m. ET",
               "evidenceType": "PRO",
-              "mode": "BR",
-              "complete": false,
-              "proUseReported": false,
-              "note": "Suppressed range and ADS-laser setup in Hajin BR; the fifth equipped attachment is hidden. Hisoka’s Kitted report (Nov 26) adds 4.6x30mm High Velocity; Shifty’s Nov 27 X gunsmith runs the same four parts with a 60 Round Drum instead.",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Range build with a 60-round drum; matches Kitted’s most-run VEL part in all five slots (Nov 30). Aydan (Nov 29) runs the same five; Dongy (Nov 29) runs it without the laser. Variant: Hisoka (Nov 30) swaps the drum for 4.6x30mm High Velocity, the same four parts as his Nov 6 Hajin BR gunsmith.",
               "attachments": [
                 {
                   "slot": "Barrel",
@@ -1132,19 +1170,19 @@
                   "status": "verified-current-catalog"
                 },
                 {
-                  "slot": "Laser",
-                  "name": "Schlager VISIV-5",
-                  "status": "verified-current-catalog"
-                },
-                {
                   "slot": "Stock",
                   "name": "EXP U-Turn Stock",
                   "status": "verified-current-catalog"
                 },
                 {
-                  "slot": "Unknown equipped slot",
-                  "name": null,
-                  "status": "unknown"
+                  "slot": "Magazine",
+                  "name": "60 Round Drum",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Laser",
+                  "name": "Schlager VISIV-5",
+                  "status": "verified-current-catalog"
                 }
               ]
             },
@@ -1159,7 +1197,7 @@
               "mode": "unverified",
               "complete": true,
               "proUseReported": true,
-              "note": "Balanced control and range build, re-confirmed on spam’s page Nov 26. Kenner (Nov 26) runs it with an FSS Crackdown in place of the 212 LC40 Comp; Apathy’s earlier report used an LM Combat Grip as the rear grip. Mode not stated.",
+              "note": "Balanced control and range build, re-confirmed on spam’s page Nov 26. Kenner (Nov 29) runs it with an FSS Crackdown in place of the 212 LC40 Comp; Apathy’s earlier report used an LM Combat Grip as the rear grip. Mode not stated.",
               "attachments": [
                 {
                   "slot": "Barrel",
@@ -1228,8 +1266,7 @@
                 }
               ]
             }
-          ],
-          "whenToPick": "When you want the VEL’s handling and movement; CODMunity calcs it a touch faster than the ISO at every range."
+          ]
         },
         {
           "id": "br-voyak",
@@ -1767,46 +1804,44 @@
         },
         {
           "id": "br-iso",
-          "role": "Close range · candidate, not map-verified",
+          "role": "Close range · alternative",
           "roleKey": "close",
-          "placement": "pick",
+          "placement": "alternative",
           "evidenceTags": [
             "CALC",
             "AGG"
           ],
           "weapon": "ISO Nightshade",
           "confidence": "Emerging",
-          "summary": "10 of 22 tracked pros on Kitted Nov 28, #1 close again; Kenner and Repullze switched in from the VEL.",
+          "summary": "8 of 22 tracked pros on Kitted Nov 30 (10/23 Nov 29); Kenner and Krinkz moved to the VEL.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds · mode unverified",
           "observed": {
-            "n": 10,
+            "n": 8,
             "total": 22,
             "names": [
               "FifaKill (roster)",
               "Lenun (roster)",
-              "EmSage (roster)",
               "FLS (roster)",
-              "Kenner (roster)",
               "Biffle",
-              "Apathy",
               "Repullze",
+              "Adriann",
               "Ketchup",
-              "Krinkz"
+              "jboned"
             ],
-            "date": "2026-11-28",
-            "dateLabel": "Kitted Nov 28",
-            "caveat": "Kitted CSV counts 10/22 at 8:38 a.m. ET Nov 28 (8/23 Nov 27). In on their own pages: Kenner (Nov 28) and Repullze (Nov 27) from the VEL; Ketchup (Nov 27) newly counted. TeePee’s own page (Nov 27) still shows the ISO but he is not counted (11 at most). ZLR Carbon-900 10/10, 40 Round Mag 7/10. VEL 8/22. Rolling panel, no map/mode tag.",
+            "date": "2026-11-30",
+            "dateLabel": "Kitted Nov 30",
+            "caveat": "Kitted CSV counts 8/22 at 7:35 a.m. ET Nov 30 (10/23 Nov 29). Off it: Kenner and Krinkz (VEL, Nov 29); EmSage left the panel. In: FifaKill (Nov 30). Apathy, TeePee and EmSage show the ISO on their own pages but are not counted (11 on own pages). ZLR Carbon-900 8/8, 40 Round Mag 6/8, Demo STP-1 5/8. Rolling panel, no map/mode tag.",
             "sourceIds": [
-              "kitted-iso-nov28",
-              "kitted-switches-nov28",
+              "kitted-iso-nov30",
+              "kitted-switches-nov30",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "10 / 22 tracked pros · Kitted Nov 28"
+            "display": "8 / 22 tracked pros · Kitted Nov 30"
           },
           "build": {
-            "owner": "Kenner",
+            "owner": "jboned",
             "kind": "Individual reported MW4 build · matches Kitted ISO consensus 5/5",
             "legacy": false,
             "status": "5 current MW4 parts · one individual set",
@@ -1824,18 +1859,18 @@
                 "name": "EXP G2-44 Stock"
               },
               {
-                "slot": "Magazine",
-                "name": "40 Round Mag"
+                "slot": "Rear Grip",
+                "name": "Demo STP-1"
               },
               {
-                "slot": "Ammunition",
-                "name": "9mm Parabellum Overpressured"
+                "slot": "Magazine",
+                "name": "40 Round Mag"
               }
             ],
-            "note": "Kenner’s five current MW4 parts (confirmed Nov 28), which match Kitted’s most-run ISO part in every slot. Biffle’s build is a separate tab.",
+            "note": "jboned’s five current MW4 parts (confirmed Nov 28), which match Kitted’s most-run ISO part in every slot (Nov 30). Biffle’s build is a separate tab.",
             "sourceIds": [
-              "kitted-kenner-iso",
-              "kitted-iso-nov28",
+              "kitted-jboned-iso",
+              "kitted-iso-nov30",
               "codmunity-iso-catalog"
             ]
           },
@@ -1847,7 +1882,7 @@
               "jgod"
             ]
           },
-          "counterpoint": "DISAGREEMENT · Pick rests on Kitted pro use, not TTK. ISO 10/22 vs VEL 8/22 on Kitted (Nov 28), but counting own pages it is close to even (ISO up to 11, VEL up to 11). CODMunity’s calculator has the VEL slightly faster in every band (567 vs 585 ms at 0–10m); JGOD’s launch calc favors the ISO inside 15m. WZStats (Nov 28) ranks the ISO #1 close; WarzoneLoadout has the Striga #1. Kitted’s panel has no map/mode tag.",
+          "counterpoint": "DISAGREEMENT · Below the pick bar on Kitted: VEL 12/22 vs ISO 8/22 (Nov 30). WZStats (Nov 30) still ranks the ISO #1 close; JGOD’s launch calc favors it inside 15m, while CODMunity’s calculator has the VEL slightly faster in every band (567 vs 585 ms at 0–10m).",
           "sourceIds": [
             "jgod",
             "wzstats-iso-close",
@@ -1862,22 +1897,25 @@
             "kitted-iso-nov27",
             "kitted-switches-nov27",
             "kitted-iso-nov28",
-            "kitted-switches-nov28"
+            "kitted-switches-nov28",
+            "kitted-iso-nov30",
+            "kitted-switches-nov30",
+            "kitted-jboned-iso"
           ],
-          "fullSummary": "Emerging close-range pick on pro adoption: Kitted’s #1 close-range gun at 10/22 (Nov 28), two ahead of the VEL. Every counted runner uses the ZLR Carbon-900; the most-run muzzle and stock moved to FSS Crackdown and EXP G2-44 (Kenner’s build). Mode unverified.",
+          "fullSummary": "Emerging close-range alternative after leading pro use Nov 28–29. Every counted runner uses the ZLR Carbon-900; the most-run set is now jboned’s (FSS Crackdown, EXP G2-44 Stock, Demo STP-1, 40 Round Mag). Mode unverified.",
           "builds": [
             {
-              "id": "iso-kenner",
+              "id": "iso-jboned",
               "label": "ISO Build 1",
-              "sourceName": "Kitted · Kenner individual report (consensus match)",
-              "url": "https://kitted.gg/streamer/kenner/iso-nightshade",
+              "sourceName": "Kitted · jboned individual report (consensus match)",
+              "url": "https://kitted.gg/streamer/jboned",
               "date": "2026-11-28",
               "dateBasis": "source confirmation date",
               "evidenceType": "AGG",
               "mode": "unverified",
               "complete": true,
               "proUseReported": true,
-              "note": "Range-and-control build that matches Kitted’s most-run ISO part in all five slots (Nov 28). Repullze (Nov 27) runs the same barrel, muzzle and stock with a 50 Round Drum Mag; Apathy and FLS run similar G2-44 sets.",
+              "note": "Range-and-control build that matches Kitted’s most-run ISO part in all five slots (Nov 30). FLS (Nov 29) runs it with an XRK Herder 40 instead of the Crackdown; Kenner’s Nov 28 ISO used 9mm Parabellum Overpressured instead of the STP-1.",
               "attachments": [
                 {
                   "slot": "Barrel",
@@ -1895,13 +1933,13 @@
                   "status": "verified-current-catalog"
                 },
                 {
-                  "slot": "Magazine",
-                  "name": "40 Round Mag",
+                  "slot": "Rear Grip",
+                  "name": "Demo STP-1",
                   "status": "verified-current-catalog"
                 },
                 {
-                  "slot": "Ammunition",
-                  "name": "9mm Parabellum Overpressured",
+                  "slot": "Magazine",
+                  "name": "40 Round Mag",
                   "status": "verified-current-catalog"
                 }
               ]
@@ -1917,7 +1955,7 @@
               "mode": "unverified",
               "complete": true,
               "proUseReported": true,
-              "note": "Biffle’s ISO build with the Demo Kilo90 Stock and Demo STP-1 grip instead of a muzzle and G2-44 (still his ISO on his Nov 27 page); Ketchup (Nov 27) runs a similar STP-1 heavy-stock set.",
+              "note": "Biffle’s ISO build with the Demo Kilo90 Stock and 9mm Parabellum Overpressured instead of a muzzle and G2-44; Adriann (Nov 29) runs the exact same five, and Biffle re-confirmed it Nov 29.",
               "attachments": [
                 {
                   "slot": "Barrel",
@@ -1986,7 +2024,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "whenToPick": "When you want the Carbon-900 range build; every counted ISO runner uses that barrel, and WZStats still ranks it #1 close."
         },
         {
           "id": "br-striga",
@@ -2000,30 +2039,28 @@
           "whenToPick": "Close-range fights you can pre-aim, where raw TTK matters more than handling.",
           "weapon": "Wz.55 Striga",
           "confidence": "Emerging",
-          "summary": "Six named pros on Nov 28 (4/22 on Kitted + 2 X posts); ISO is the close pick.",
+          "summary": "Four named pros on Nov 30 (2/22 on Kitted + 2 X posts); the VEL is the close pick.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds",
           "observed": {
-            "n": 6,
+            "n": 4,
             "total": 24,
             "names": [
               "Almond (X)",
               "Shifty (X)",
-              "Aydan (roster)",
               "Melvn (roster)",
-              "Hisoka (roster)",
               "JoeWo"
             ],
-            "date": "2026-11-28",
-            "dateLabel": "X posts + Kitted Nov 28",
-            "caveat": "Almond (Nov 11, 1:34 a.m. ET) and Shifty (Nov 12, 4:04 p.m. ET) posted Striga gunsmiths on X; Kitted’s CSV counts 4/22 at 8:38 a.m. ET Nov 28 (Aydan, JoeWo, Hisoka, Melvn). Metaphor moved to Osprey + VEL (Nov 27). bbreadman and Jukeyz show it on their own pages (Nov 27). Denominator = Kitted’s 22-pro panel + the 2 off-panel posters.",
+            "date": "2026-11-30",
+            "dateLabel": "X posts + Kitted Nov 30",
+            "caveat": "Almond (Nov 11, 1:34 a.m. ET) and Shifty (Nov 12, 4:04 p.m. ET) posted Striga gunsmiths on X; Kitted’s CSV counts 2/22 at 7:35 a.m. ET Nov 30 (JoeWo, Melvn). Aydan moved to the VEL and FifaKill to the ISO (Nov 29–30); Shifty now runs MCW + VEL. bbreadman (Nov 29) and Jukeyz (Nov 30) show it on their own pages. Denominator = Kitted’s 22-pro panel + the 2 off-panel posters.",
             "sourceIds": [
               "almond-striga",
               "shifty-striga",
               "kitted-striga",
               "kitted-panel"
             ],
-            "display": "6 named pros · 4/22 Kitted + 2 X posts"
+            "display": "4 named pros · 2/22 Kitted + 2 X posts"
           },
           "build": null,
           "test": {
@@ -2035,7 +2072,7 @@
               "codmunity-ttk"
             ]
           },
-          "counterpoint": "Pick bar not met: on Kitted’s panel ISO leads 10/22 and VEL 8/22 vs Striga 4/22 (Nov 28). Almond calls the Striga a pre-aim/strafe gun and points to ISO or VEL for movement. Shifty’s build is from a Resurgence event; BR use is not separately shown. Calculators still disagree (JGOD 553 ms at 0m, CODMunity 617 ms at 0–10m).",
+          "counterpoint": "Pick bar not met: on Kitted’s panel the VEL leads 12/22 and the ISO 8/22 vs Striga 2/22 (Nov 30). Almond calls the Striga a pre-aim/strafe gun and points to ISO or VEL for movement. Shifty’s build is from a Resurgence event; BR use is not separately shown. Calculators still disagree (JGOD 553 ms at 0m, CODMunity 617 ms at 0–10m).",
           "sourceIds": [
             "almond-striga",
             "shifty-striga",
@@ -2176,9 +2213,9 @@
           "id": "br-close",
           "key": "close",
           "label": "Close range",
-          "pickId": "br-iso",
+          "pickId": "br-vel",
           "alternativeIds": [
-            "br-vel",
+            "br-iso",
             "br-striga"
           ]
         },
@@ -2595,6 +2632,22 @@
     }
   ],
   "changelog": [
+    {
+      "date": "Nov 30, 2026 · morning ET",
+      "title": "VEL 46 takes the close-range pick",
+      "text": "Kitted now counts the VEL 46 on 12 of 22 tracked pros (8/22 on Nov 28), with Kenner and Krinkz switching over from the ISO and Aydan from the Striga (all Nov 29), and Ryda joining the panel on it. The ISO Nightshade drops to 8/22, so the VEL is the BR close-range pick and the ISO an alternative. On pros’ own pages the gap is wider (VEL 17, ISO 11). The most-run VEL parts are exactly Shifty’s Nov 27 X gunsmith (VB-46 Series 11, FSS Crackdown, EXP U-Turn Stock, 60 Round Drum, Schlager Visiv-5), now VEL Build 1. ISO Build 1 is now jboned’s set (ZLR Carbon-900, FSS Crackdown, EXP G2-44 Stock, Demo STP-1, 40 Round Mag) since Kenner left the ISO. Osprey 15/22, Striga 2/22, Squall 3/22. Aggregators (WZStats Nov 30) still rank the ISO first. No new Warzone patch.",
+      "sourceIds": [
+        "kitted-vel-nov30",
+        "kitted-iso-nov30",
+        "kitted-switches-nov30",
+        "shifty-vel-nov27",
+        "kitted-jboned-iso",
+        "kitted-cronen",
+        "kitted-striga",
+        "kitted-squall",
+        "kitted-panel"
+      ]
+    },
     {
       "date": "Nov 28, 2026 · morning ET",
       "title": "ISO Nightshade back to the close-range pick",
