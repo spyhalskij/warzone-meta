@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
   "project": "Warzone Meta",
-  "snapshotDate": "2026-11-30",
-  "updatedLabel": "Nov 30, 2026 · morning ET",
-  "researchedWindow": "Nov 6, 2026 · afternoon data audit · reads through ~2:26 p.m. ET; TTK tables re-read Nov 7, ~8:20 a.m. ET; sniper role read Nov 7, late morning ET; Kitted usage re-read Nov 10, ~10:00 a.m. ET; Striga X posts and Kitted re-read Nov 12, ~6:40 p.m. ET; Kitted and top-50 X sweep re-read Nov 13, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 15, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 16, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 19, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 24, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 27, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 28, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 30, ~10:00 a.m. ET",
-  "patch": "MW4 / Season 1",
+  "snapshotDate": "2026-12-02",
+  "updatedLabel": "Dec 2, 2026 · afternoon ET",
+  "researchedWindow": "Nov 6, 2026 · afternoon data audit · reads through ~2:26 p.m. ET; TTK tables re-read Nov 7, ~8:20 a.m. ET; sniper role read Nov 7, late morning ET; Kitted usage re-read Nov 10, ~10:00 a.m. ET; Striga X posts and Kitted re-read Nov 12, ~6:40 p.m. ET; Kitted and top-50 X sweep re-read Nov 13, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 15, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 16, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 19, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 24, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 27, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 28, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 30, ~10:00 a.m. ET; Season 1 Reloaded official Warzone notes (posted 11:07 a.m. ET) read Dec 2, ~3:00 p.m. ET, with Kitted (2:45 p.m. ET) and a top-50 X check since 1 p.m. ET",
+  "patch": "MW4 / Season 1 Reloaded",
   "season": "Hajin Conflict · Season 1",
   "launch": "Nov 6, 2026 · 12:00 a.m. ET",
   "evidenceCutoff": "Nov 7, 2026 · late morning ET",
@@ -736,6 +736,46 @@
       "date": "confirmed Nov 28",
       "url": "https://kitted.gg/streamer/jboned",
       "note": "ZLR Carbon-900, FSS Crackdown, EXP G2-44 Stock, Demo STP-1, 40 Round Mag; paired with the Cronen Osprey. Matches Kitted’s most-run ISO part in every slot (Nov 30). FLS (Nov 29) runs it with an XRK Herder 40 instead of the Crackdown."
+    },
+    {
+      "id": "official-s1r",
+      "label": "Warzone Season 1 Reloaded patch notes",
+      "kind": "OFFICIAL",
+      "date": "Dec 2 · posted 11:07 a.m. ET",
+      "url": "https://www.callofduty.com/patchnotes/2026/12/call-of-duty-mw4-warzone-season-1-reloaded-patch-notes",
+      "note": "Raven Software notes, read in full Dec 2 (HTTP 200). Weapon tuning: Osprey, ISO, Striga and VEL nerfed; Axion, PPSh-41, CSG-35, Patriot XMR buffed; Astaroth and KG-7 ADS faster; MW4-wide firing sway −30% and flinch −20%. No Han 86, Squall, Mosin, hitscan, aim-assist or semi-auto-bug entry."
+    },
+    {
+      "id": "raven-s1r",
+      "label": "@RavenSoftware · Season 1 Reloaded notes live",
+      "kind": "OFFICIAL",
+      "date": "Dec 2 · 11:07 a.m. ET",
+      "url": "https://x.com/RavenSoftware/status/2128159140442935474",
+      "note": "Announces the Warzone notes (Weapon Adjustments). Update went live at 12:12 p.m. ET per @InfinityWard (https://x.com/InfinityWard/status/2128175534446362704)."
+    },
+    {
+      "id": "kitted-dec2",
+      "label": "Kitted · most-used weapons (post-patch day)",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 2:45 p.m. ET",
+      "url": "https://kitted.gg/meta/most-used-weapons",
+      "note": "22 tracked pros: Osprey 13, VEL 46 12, ISO 7, Squall 2, M4 2, Mosin 2, Striga 2, Axion 1 (Ryda), Finn 1, MCW 1, Nyx 1. Pages refresh from gunsmith captures, so most counts still reflect pre-patch builds."
+    },
+    {
+      "id": "fifakill-axion-striga",
+      "label": "FifaKill · Axion + Striga gunsmith screenshots",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 1:46 p.m. ET",
+      "url": "https://x.com/Fifakill_/status/2128199184784535938",
+      "note": "\"Season 1.5 meta\": Axion (Cronen DC-Forge 40, FSS IS300, FSS Fireline Grip, Locus PX3 Canted, 100 Round Drum) and Wz.55 Striga (GW Sender 500, FTAC Silent Recon, Slimline Elite, Matuzek 532-L Grip, 50 Round Drum). Read off the screenshots. Mode not stated."
+    },
+    {
+      "id": "kitted-axion-dec2",
+      "label": "Kitted · Axion (Ryda)",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 2:45 p.m. ET",
+      "url": "https://kitted.gg/loadout/axion",
+      "note": "1 of 22: Ryda, SA DMN-L 30\" barrel, 100 Round Drum, FSS IS300, Locus PX3 Canted, TA Harrow Stock. Mode not stated."
     }
   ],
   "sample": {
@@ -763,7 +803,7 @@
           "role": "Long range · candidate, not map-verified",
           "weapon": "Cronen Osprey",
           "confidence": "Emerging",
-          "summary": "15 of 22 tracked pros on Kitted Nov 30, the most-run gun by three.",
+          "summary": "NERFED Dec 2 (damage, headshot, recoil, bullet speed); 13/22 Kitted Dec 2. Re-verify post-patch.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only",
           "observed": {
@@ -836,12 +876,12 @@
           "test": {
             "kind": "CALC",
             "value": "748 ms · far calculation",
-            "note": "JGOD’s fastest listed base-gun far comparison, not Spam’s five attachments or an actual contest measurement.",
+            "note": "JGOD’s fastest listed base-gun far comparison, not Spam’s five attachments or an actual contest measurement. Predates the Dec 2 Season 1 Reloaded tuning.",
             "sourceIds": [
               "jgod"
             ]
           },
-          "counterpoint": "Far-range calculation and editorial ranks support an Emerging watch only. No map-tagged competitive result or official population statistic establishes a Hajin winner. Tier-16 unlock excludes some early users.",
+          "counterpoint": "PATCH DEC 2 (official) · max damage 31→30, mid 28→26, min 26→24, headshot ×1.23→1.15, recoil +8%, bullet velocity 900→870 m/s. Raven calls it \"a clear outlier\". The pick rests on pre-patch pro use (Kitted 13/22 at 2:45 p.m. ET Dec 2) and pre-patch TTK; keep it until post-patch use is read, but treat it as needing re-verification. It also joins ground loot Dec 2. Far-range calculation and editorial ranks support an Emerging watch only. No map-tagged competitive result or official population statistic establishes a Hajin winner. Tier-16 unlock excludes some early users.",
           "sourceIds": [
             "official",
             "mw4-launch",
@@ -858,7 +898,10 @@
             "wzl",
             "kitted-switches-nov27",
             "kitted-switches-nov28",
-            "kitted-switches-nov30"
+            "kitted-switches-nov30",
+            "official-s1r",
+            "raven-s1r",
+            "kitted-dec2"
           ],
           "unlock": "Battle Pass tier 16",
           "fullSummary": "Clears the current-gun registry and five-part MW4 compatibility gate. One roster pro plus one supplemental current report; Hajin/Zodiac proof remains absent.",
@@ -925,7 +968,8 @@
                 }
               }
             }
-          ]
+          ],
+          "reverify": true
         },
         {
           "id": "br-squall",
@@ -971,7 +1015,7 @@
               "codmunity-ttk"
             ]
           },
-          "counterpoint": "Well below the pick bar: Osprey 15/22 vs Squall 3/22 on Kitted (Nov 30). Biffle, Newbz, HusKerrs and Hisoka have all left it since Nov 24. The HusKerrs build below is his Nov 23 record. No X gunsmith post or tournament-tagged build.",
+          "counterpoint": "PATCH DEC 2 · no listed change to this gun; the MW4-wide firing-sway (−30%) and flinch (−20%) cuts apply to it, so TTK and handling are unmeasured post-patch. Well below the pick bar: Osprey 15/22 vs Squall 3/22 on Kitted (Nov 30). Biffle, Newbz, HusKerrs and Hisoka have all left it since Nov 24. The HusKerrs build below is his Nov 23 record. No X gunsmith post or tournament-tagged build.",
           "sourceIds": [
             "kitted-squall",
             "kitted-apathy-squall",
@@ -980,7 +1024,9 @@
             "kitted-method",
             "jgod",
             "codmunity-ttk",
-            "kitted-switches-nov27"
+            "kitted-switches-nov27",
+            "official-s1r",
+            "raven-s1r"
           ],
           "fullSummary": "Testing long-range alternative: still Kitted’s #2 long-range gun, but down to ScummN (plus bbreadman’s own page). The build tab is HusKerrs’ Nov 23 record. Mode unverified.",
           "builds": [
@@ -1024,14 +1070,15 @@
                 }
               ]
             }
-          ]
+          ],
+          "reverify": true
         },
         {
           "id": "br-vel",
           "role": "Close range · candidate, not map-verified",
           "weapon": "VEL 46",
           "confidence": "Emerging",
-          "summary": "12 of 22 tracked pros on Kitted Nov 30, #1 close; Kenner, Krinkz and Aydan switched in Nov 29.",
+          "summary": "VEL 46 hit lightly Dec 2 (neck/upper torso ×0.95); 12/22 Kitted Dec 2. Re-verify post-patch.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds · mode unverified",
           "observed": {
@@ -1100,12 +1147,12 @@
           "test": {
             "kind": "CALC",
             "value": "ISO faster at 0m / 15m · VEL faster at 40m (CALC)",
-            "note": "JGOD launch-day calculations: ISO Nightshade / VEL 46 = 585 / 630 ms at 0m, 650 / 693 ms at 15m, and 910 / 882 ms at 40m. Calculations with incompletely specified assumptions, not controlled live tests of these builds.",
+            "note": "JGOD launch-day calculations: ISO Nightshade / VEL 46 = 585 / 630 ms at 0m, 650 / 693 ms at 15m, and 910 / 882 ms at 40m. Calculations with incompletely specified assumptions, not controlled live tests of these builds. Predates the Dec 2 Season 1 Reloaded tuning.",
             "sourceIds": [
               "jgod"
             ]
           },
-          "counterpoint": "DISAGREEMENT · Pick rests on Kitted pro use: VEL 12/22 vs ISO 8/22 (Nov 30), and 17 vs 11 on pros’ own pages. CODMunity’s calculator (updated Nov 30) also has the VEL slightly faster than the ISO in every band (567 vs 585 ms at 0–10m); JGOD’s launch calc favors the ISO inside 15m. Aggregators disagree: WZStats (Nov 30) still ranks the ISO #1 close and the VEL #3; WarzoneLoadout (Nov 25) has the Striga #1. Kenner has switched between the ISO and VEL four times since Nov 21. Kitted’s panel has no map/mode tag.",
+          "counterpoint": "DISAGREEMENT · Pick rests on Kitted pro use: VEL 12/22 vs ISO 8/22 (Nov 30), and 17 vs 11 on pros’ own pages. CODMunity’s calculator (updated Nov 30) also has the VEL slightly faster than the ISO in every band (567 vs 585 ms at 0–10m); JGOD’s launch calc favors the ISO inside 15m. Aggregators disagree: WZStats (Nov 30) still ranks the ISO #1 close and the VEL #3; WarzoneLoadout (Nov 25) has the Striga #1. Kenner has switched between the ISO and VEL four times since Nov 21. Kitted’s panel has no map/mode tag. PATCH DEC 2 (official) · neck and upper-torso multipliers 1→0.95 (−5%); no base damage or range change. It also replaces the ISO as the default BR Stalker loadout. Smallest nerf of the close-range three; its Kitted count (12/22 at 2:45 p.m. ET Dec 2) is not yet post-patch evidence.",
           "sourceIds": [
             "official",
             "mw4-launch",
@@ -1135,7 +1182,10 @@
             "kitted-switches-nov28",
             "shifty-vel-nov27",
             "kitted-vel-nov30",
-            "kitted-switches-nov30"
+            "kitted-switches-nov30",
+            "official-s1r",
+            "raven-s1r",
+            "kitted-dec2"
           ],
           "fullSummary": "Emerging close-range pick on pro adoption: Kitted’s #1 close-range gun at 12/22 (Nov 30), four ahead of the ISO. The most-run VEL parts are exactly the five on Shifty’s Nov 27 X gunsmith (VB-46 Series 11, FSS Crackdown, EXP U-Turn Stock, 60 Round Drum, Schlager Visiv-5); Aydan runs the same set. Hisoka’s Hajin BR gunsmith shows four of them. Mode unverified.",
           "roleKey": "close",
@@ -1266,7 +1316,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "reverify": true
         },
         {
           "id": "br-voyak",
@@ -1308,7 +1359,7 @@
             ]
           },
           "test": null,
-          "counterpoint": "The mixed rolling panel has the largest legacy-use signal, but not two comparable controlled S1 measurements or direct mode-tagged tournament proof. Current-use evidence does not validate its listed BO7 attachment recipes.",
+          "counterpoint": "PATCH DEC 2 · no change listed; the sway and flinch cuts name MW4 weapons, not Legacy presets. The mixed rolling panel has the largest legacy-use signal, but not two comparable controlled S1 measurements or direct mode-tagged tournament proof. Current-use evidence does not validate its listed BO7 attachment recipes.",
           "sourceIds": [
             "official",
             "mw4-launch",
@@ -1318,7 +1369,9 @@
             "kitted-fls",
             "kitted-fifakill",
             "kitted-kt3",
-            "old-bo7"
+            "old-bo7",
+            "official-s1r",
+            "raven-s1r"
           ],
           "preReset": false,
           "legacy": true,
@@ -1343,7 +1396,7 @@
           ],
           "weapon": "KG-7 Vulcan",
           "confidence": "Testing",
-          "summary": "Long-range pick: 2-shot at all ranges, 75m one-shot per JGOD; tops aggregator sniper lists.",
+          "summary": "KG-7 ADS buffed Dec 2 (610→590 ms); still no pro use. Semi-auto delay bug not listed as fixed.",
           "modeUnlabeled": true,
           "editable": "MW4 · Sniper Rifle · mode unverified",
           "observed": {
@@ -1494,12 +1547,12 @@
           "test": {
             "kind": "CALC",
             "value": "2 STK all ranges · 1463 ms · 75m one-shot note",
-            "note": "JGOD Nov 6 base-gun calculation. The 75m figure is a one-shot note, not a measured full-plate range.",
+            "note": "JGOD Nov 6 base-gun calculation. The 75m figure is a one-shot note, not a measured full-plate range. Predates the Dec 2 Season 1 Reloaded tuning.",
             "sourceIds": [
               "jgod"
             ]
           },
-          "counterpoint": "WZStats ranks no sniper in its top five; no measured full-plate one-shot ranges yet.",
+          "counterpoint": "WZStats ranks no sniper in its top five; no measured full-plate one-shot ranges yet. PATCH DEC 2 (official) · ADS speed 610→590 ms; no damage change. The Dec 2 notes do not mention the open semi-auto firing-delay bug (known since Nov 11), so the sniper picks stay flagged for it.",
           "sourceIds": [
             "jgod",
             "wzl-sniper",
@@ -1509,9 +1562,12 @@
             "cbass-kg7",
             "mypandaplay-kg7",
             "official",
-            "wzstats"
+            "wzstats",
+            "official-s1r",
+            "raven-s1r"
           ],
-          "fullSummary": "Long-range sniper pick on calculated data and aggregator consensus. JGOD’s Nov 6 calculation is 2 shots to kill at all ranges, 1463 ms, with a 75m one-shot note. CODMunity/WarzoneLoadout ranks it S tier #1 on Nov 6, and Sportskeeda treats only the KG-7 as meta. Kitted at 10:05 a.m. ET on Nov 7 shows 0 of 22 pros on any MW4 sniper, so there is no pro usage yet."
+          "fullSummary": "Long-range sniper pick on calculated data and aggregator consensus. JGOD’s Nov 6 calculation is 2 shots to kill at all ranges, 1463 ms, with a 75m one-shot note. CODMunity/WarzoneLoadout ranks it S tier #1 on Nov 6, and Sportskeeda treats only the KG-7 as meta. Kitted at 10:05 a.m. ET on Nov 7 shows 0 of 22 pros on any MW4 sniper, so there is no pro usage yet.",
+          "reverify": true
         },
         {
           "id": "br-mosin",
@@ -1542,9 +1598,11 @@
           },
           "build": null,
           "test": null,
-          "counterpoint": "One source only. The post leaves the mode unverified, so confidence stays Testing.",
+          "counterpoint": "PATCH DEC 2 · no listed change to this gun; the MW4-wide firing-sway (−30%) and flinch (−20%) cuts apply to it, so TTK and handling are unmeasured post-patch. One source only. The post leaves the mode unverified, so confidence stays Testing.",
           "sourceIds": [
-            "fifakill-mosin"
+            "fifakill-mosin",
+            "official-s1r",
+            "raven-s1r"
           ],
           "fullSummary": "AG pro Fifakill's launch-week Mosin. One source so far, mode unverified. Long-range marksman setup; Fifakill compares it to the original Warzone Kar98k.",
           "builds": [
@@ -1589,7 +1647,8 @@
               ]
             }
           ],
-          "whenToPick": "Medium-range quick-scoping; marksman rifle, not a long-range sniper."
+          "whenToPick": "Medium-range quick-scoping; marksman rifle, not a long-range sniper.",
+          "reverify": true
         },
         {
           "id": "br-han",
@@ -1656,7 +1715,7 @@
               "jgod"
             ]
           },
-          "counterpoint": "One pro only: Metaphor’s Nov 22 BR Solos build is the only current pro Han 86 record (1/25 on Kitted). Hisoka’s report is a launch-day partial and CODMunity’s complete build is an aggregator recipe not tied to a named pro.",
+          "counterpoint": "PATCH DEC 2 · no listed change to this gun; the MW4-wide firing-sway (−30%) and flinch (−20%) cuts apply to it, so TTK and handling are unmeasured post-patch. One pro only: Metaphor’s Nov 22 BR Solos build is the only current pro Han 86 record (1/25 on Kitted). Hisoka’s report is a launch-day partial and CODMunity’s complete build is an aggregator recipe not tied to a named pro.",
           "sourceIds": [
             "official",
             "mw4-launch",
@@ -1670,7 +1729,9 @@
             "slimline-current",
             "jgod",
             "metaphor-han-x",
-            "kitted-han-nov24"
+            "kitted-han-nov24",
+            "official-s1r",
+            "raven-s1r"
           ],
           "fullSummary": "Testing support pick with one current pro build: Metaphor’s suppressed long-barrel Han 86 from a 49-kill BR Hajin Solos match (Nov 22). Launch-day and aggregator builds follow.",
           "roleKey": "support",
@@ -1800,7 +1861,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "reverify": true
         },
         {
           "id": "br-iso",
@@ -1813,7 +1875,7 @@
           ],
           "weapon": "ISO Nightshade",
           "confidence": "Emerging",
-          "summary": "8 of 22 tracked pros on Kitted Nov 30 (10/23 Nov 29); Kenner and Krinkz moved to the VEL.",
+          "summary": "NERFED Dec 2 (damage, range, ADS 175→185 ms); 7/22 Kitted Dec 2. Re-verify post-patch.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds · mode unverified",
           "observed": {
@@ -1877,12 +1939,12 @@
           "test": {
             "kind": "CALC",
             "value": "585 ms at 0m and 650 ms at 15m vs VEL 630/693; VEL faster at 40m (882 vs 910)",
-            "note": "JGOD calculated TTK, Nov 6 2026: ISO 585 ms at 0m and 650 ms at 15m versus VEL 630/693. VEL is faster at 40m (882 vs 910). Armor and HP are not stated; a 300 HP reading is inferred from the shots-to-kill counts. These times are for the base guns, not the attachment lists on this card.",
+            "note": "JGOD calculated TTK, Nov 6 2026: ISO 585 ms at 0m and 650 ms at 15m versus VEL 630/693. VEL is faster at 40m (882 vs 910). Armor and HP are not stated; a 300 HP reading is inferred from the shots-to-kill counts. These times are for the base guns, not the attachment lists on this card. Predates the Dec 2 Season 1 Reloaded tuning.",
             "sourceIds": [
               "jgod"
             ]
           },
-          "counterpoint": "DISAGREEMENT · Below the pick bar on Kitted: VEL 12/22 vs ISO 8/22 (Nov 30). WZStats (Nov 30) still ranks the ISO #1 close; JGOD’s launch calc favors it inside 15m, while CODMunity’s calculator has the VEL slightly faster in every band (567 vs 585 ms at 0–10m).",
+          "counterpoint": "PATCH DEC 2 (official) · max damage 34→32, max-damage range 14→12.52 m, mid damage 30→29 with its range 24→21.01 m, ADS 175→185 ms; min damage unchanged at 23. Largest nerf of the close-range three. Kitted 7/22 at 2:45 p.m. ET Dec 2. DISAGREEMENT · Below the pick bar on Kitted: VEL 12/22 vs ISO 8/22 (Nov 30). WZStats (Nov 30) still ranks the ISO #1 close; JGOD’s launch calc favors it inside 15m, while CODMunity’s calculator has the VEL slightly faster in every band (567 vs 585 ms at 0–10m).",
           "sourceIds": [
             "jgod",
             "wzstats-iso-close",
@@ -1900,7 +1962,10 @@
             "kitted-switches-nov28",
             "kitted-iso-nov30",
             "kitted-switches-nov30",
-            "kitted-jboned-iso"
+            "kitted-jboned-iso",
+            "official-s1r",
+            "raven-s1r",
+            "kitted-dec2"
           ],
           "fullSummary": "Emerging close-range alternative after leading pro use Nov 28–29. Every counted runner uses the ZLR Carbon-900; the most-run set is now jboned’s (FSS Crackdown, EXP G2-44 Stock, Demo STP-1, 40 Round Mag). Mode unverified.",
           "builds": [
@@ -2025,7 +2090,8 @@
               ]
             }
           ],
-          "whenToPick": "When you want the Carbon-900 range build; every counted ISO runner uses that barrel, and WZStats still ranks it #1 close."
+          "whenToPick": "When you want the Carbon-900 range build; every counted ISO runner uses that barrel, and WZStats still ranks it #1 close.",
+          "reverify": true
         },
         {
           "id": "br-striga",
@@ -2039,7 +2105,7 @@
           "whenToPick": "Close-range fights you can pre-aim, where raw TTK matters more than handling.",
           "weapon": "Wz.55 Striga",
           "confidence": "Emerging",
-          "summary": "Four named pros on Nov 30 (2/22 on Kitted + 2 X posts); the VEL is the close pick.",
+          "summary": "NERFED Dec 2 (damage 45→44, 41→39, range −6%); 2/22 Kitted Dec 2. Re-verify post-patch.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds",
           "observed": {
@@ -2066,13 +2132,13 @@
           "test": {
             "kind": "CALC",
             "value": "JGOD 553 ms at 0m · CODMunity 617 ms at 0–10m",
-            "note": "Calculator TTK, kept as separate sources. JGOD base gun: 553/645/829/829 ms at 0m/15m/40m/far (STK 7/8/10/10). CODMunity band averages: 617/788/952/1025 ms at 0–10/10–40/40–80/80–120m, with a 64 ms open-bolt delay shown. Buckets are not merged. JGOD armor is inferred, not stated. CODMunity states 300 HP and 3 plates. The CODMunity default build is unconfirmed.",
+            "note": "Calculator TTK, kept as separate sources. JGOD base gun: 553/645/829/829 ms at 0m/15m/40m/far (STK 7/8/10/10). CODMunity band averages: 617/788/952/1025 ms at 0–10/10–40/40–80/80–120m, with a 64 ms open-bolt delay shown. Buckets are not merged. JGOD armor is inferred, not stated. CODMunity states 300 HP and 3 plates. The CODMunity default build is unconfirmed. Predates the Dec 2 Season 1 Reloaded tuning.",
             "sourceIds": [
               "jgod",
               "codmunity-ttk"
             ]
           },
-          "counterpoint": "Pick bar not met: on Kitted’s panel the VEL leads 12/22 and the ISO 8/22 vs Striga 2/22 (Nov 30). Almond calls the Striga a pre-aim/strafe gun and points to ISO or VEL for movement. Shifty’s build is from a Resurgence event; BR use is not separately shown. Calculators still disagree (JGOD 553 ms at 0m, CODMunity 617 ms at 0–10m).",
+          "counterpoint": "PATCH DEC 2 (official) · max damage 45→44, mid 41→39, mid-damage range 22.99→21.51 m; max-damage range and min damage unchanged. FifaKill posted a Striga gunsmith at 1:46 p.m. ET Dec 2 (GW Sender 500, FTAC Silent Recon, Slimline Elite, Matuzek 532-L Grip, 50 Round Drum) beside the Axion. Pick bar not met: on Kitted’s panel the VEL leads 12/22 and the ISO 8/22 vs Striga 2/22 (Nov 30). Almond calls the Striga a pre-aim/strafe gun and points to ISO or VEL for movement. Shifty’s build is from a Resurgence event; BR use is not separately shown. Calculators still disagree (JGOD 553 ms at 0m, CODMunity 617 ms at 0–10m).",
           "sourceIds": [
             "almond-striga",
             "shifty-striga",
@@ -2081,7 +2147,11 @@
             "kitted-panel",
             "swagg-striga",
             "jgod",
-            "codmunity-ttk"
+            "codmunity-ttk",
+            "official-s1r",
+            "raven-s1r",
+            "kitted-dec2",
+            "fifakill-axion-striga"
           ],
           "fullSummary": "Emerging alternative: the fastest-growing SMG among pros on Nov 11–13. Kitted's 6-runner consensus (50 Round Drum Mag, Wire Stock, GW Sender 500, FTAC Silent Recon, Slimline Elite) now matches Almond's build tab. Pick it for raw close-range TTK when you can pre-aim; take the VEL or ISO if you need movement. Mode unverified.",
           "builds": [
@@ -2205,7 +2275,8 @@
                 }
               ]
             }
-          ]
+          ],
+          "reverify": true
         }
       ],
       "roles": [
@@ -2575,6 +2646,31 @@
   },
   "officialChanges": [
     {
+      "text": "Dec 2 Season 1 Reloaded (live 12:12 p.m. ET; notes 11:07 a.m. ET): Osprey max damage 31→30, mid 28→26, min 26→24, headshot ×1.23→1.15, recoil +8%, bullet velocity 900→870 m/s. ISO max 34→32 (range 14→12.52 m), mid 30→29 (range 24→21.01 m), ADS 175→185 ms. Striga max 45→44, mid 41→39 (range 22.99→21.51 m). VEL 46 neck and upper torso ×1→0.95.",
+      "sourceIds": [
+        "official-s1r",
+        "raven-s1r"
+      ]
+    },
+    {
+      "text": "Dec 2 buffs: Axion mid-range 54.99→59.99 m, min 30→32, gun kick −8%, view kick −10%, velocity 880→900 m/s. PPSh-41 max range 10.01→11 m, mid range 19.99→20.98 m, ADS 210→200 ms. CSG-35 max 26→27 (range 11→11.48 m). Patriot XMR kick −10%/−15%, SO 898F 19 recoil control 10→18%. Astaroth .57 ADS 693→658 ms; KG-7 Vulcan 610→590 ms. All MW4 weapons: firing sway about −30%, received flinch about −20%.",
+      "sourceIds": [
+        "official-s1r"
+      ]
+    },
+    {
+      "text": "Dec 2 new items, all In-Season Event Pass (War on Christmas), not live in the base game: JAK 12 shotgun, ZLR Talonhawk melee, JAK Barrage Apex, M16 Burst Apex (M4). Osprey and CSG-35 now also drop in ground loot. Default BR loadouts: Assault M4→Patriot XMR, Stalker ISO→VEL 46. New modes: Snipers and Launchers (Zodiac LTM), Extreme Resurgence (25 squads in Quads on Zodiac and Rebirth), Loaded Resurgence; Slay Drop two weeks after launch.",
+      "sourceIds": [
+        "official-s1r"
+      ]
+    },
+    {
+      "text": "Not in the Dec 2 notes: no hitscan or aim-assist change, no Han 86, Squall, Mosin or Voyak change, and the Nov 13 multiplayer-only Squall, ISO, Striga and Mosin tuning was not brought to Warzone.",
+      "sourceIds": [
+        "official-s1r"
+      ]
+    },
+    {
       "text": "Hajin is BR; Zodiac is Resurgence. Mixed-mode reports cannot become picks in both without actual map/mode evidence.",
       "sourceIds": [
         "official"
@@ -2625,13 +2721,26 @@
       ]
     },
     {
-      "text": "Known issue since Nov 11, 3:53 p.m. ET: semi-auto weapons can intermittently delay firing. That affects the sniper and marksman picks (KG-7 Vulcan, Mosin-Nagant) until fixed.",
+      "text": "Known issue since Nov 11, 3:53 p.m. ET: semi-auto weapons can intermittently delay firing. That affects the sniper and marksman picks (KG-7 Vulcan, Mosin-Nagant) until fixed. Dec 2: the Season 1 Reloaded notes list no fix.",
       "sourceIds": [
-        "codupdates-semiauto"
+        "codupdates-semiauto",
+        "official-s1r"
       ]
     }
   ],
   "changelog": [
+    {
+      "date": "Dec 2, 2026 · afternoon ET",
+      "title": "Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL: picks held, all flagged to re-verify",
+      "text": "Raven's Dec 2 notes (live 12:12 p.m. ET) nerf the Cronen Osprey (damage 31/28/26 to 30/26/24, headshot 1.23 to 1.15, +8% recoil, bullet speed 900 to 870 m/s), the ISO Nightshade (max damage 34 to 32, max range 14 to 12.52 m, ADS 175 to 185 ms), the Striga (45/41 to 44/39) and lightly the VEL 46 (neck and upper torso ×0.95). The KG-7 gets faster ADS (610 to 590 ms). The Axion, PPSh-41, CSG-35 and Patriot XMR are buffed, and all MW4 guns get about 30% less firing sway and 20% less flinch. No pick changes: every count and TTK table on the site is pre-patch (Kitted 2:45 p.m. ET: Osprey 13/22, VEL 12/22, ISO 7/22, Striga 2/22), so the Osprey, VEL, ISO, Striga and KG-7 cards are flagged for re-verification. Watch: Axion (Ryda on Kitted; FifaKill posted Axion + Striga gunsmiths at 1:46 p.m. ET and called them \"Season 1.5 meta\"). No fix for the semi-auto firing-delay bug, no hitscan or aim-assist change, and the Nov 13 multiplayer-only tuning did not come to Warzone. New guns (JAK 12, M16 Burst Apex) are Event Pass items, so no cards.",
+      "sourceIds": [
+        "official-s1r",
+        "raven-s1r",
+        "kitted-dec2",
+        "fifakill-axion-striga",
+        "kitted-axion-dec2"
+      ]
+    },
     {
       "date": "Nov 30, 2026 · morning ET",
       "title": "VEL 46 takes the close-range pick",

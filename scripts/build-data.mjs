@@ -190,7 +190,8 @@ assert(byId.get('br-iso').sourceIds.includes('codmunity-iso-catalog'), 'Demo Kil
 assert(byId.get('br-han').builds[0].evidenceType === 'PRO' && byId.get('br-han').builds[0].mode.startsWith('BR'), 'Metaphor Han 86 pro build leads (Nov 24)');
 assert(byId.get('br-iso').evidenceTags.includes('CALC') && byId.get('br-iso').evidenceTags.includes('AGG'), 'ISO needs CALC and AGG');
 assert(byId.get('br-striga').evidenceTags.includes('CALC'), 'Striga needs CALC');
-assert(meta.changelog[0].date === 'Nov 30, 2026 · morning ET' && meta.changelog[0].title === 'VEL 46 takes the close-range pick', 'Nov 30 morning VEL entry must lead');
+assert(meta.changelog[0].date === 'Dec 2, 2026 · afternoon ET' && meta.changelog[0].title.startsWith('Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL'), 'Dec 2 Season 1 Reloaded entry must lead');
+assert(meta.changelog.some(entry => entry.date === 'Nov 30, 2026 · morning ET' && entry.title === 'VEL 46 takes the close-range pick'), 'Nov 30 morning VEL entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 28, 2026 · morning ET' && entry.title === 'ISO Nightshade back to the close-range pick'), 'Nov 28 ISO entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 27, 2026 · morning ET' && entry.title === 'VEL 46 retakes the close-range pick; Squall users move to the Osprey'), 'Nov 27 VEL entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 24, 2026 · morning ET' && entry.title === 'ISO Nightshade takes the close-range pick'), 'Nov 24 ISO entry must remain');
@@ -215,7 +216,7 @@ const kg7 = byId.get('br-kg7');
 assert(kg7.placement === 'pick' && kg7.confidence === 'Testing' && kg7.weapon === 'KG-7 Vulcan', 'KG-7 is the Testing sniper pick');
 assert(kg7.evidenceTags.join() === 'CALC,AGG,PRO' && kg7.summary.length <= 110, 'KG-7 evidence tags and summary drifted');
 assert(kg7.observed.n === 0 && kg7.observed.total === 22 && /no pro usage yet/i.test(kg7.observed.display), 'KG-7 pro sample must state 0/22 and no pro usage yet');
-assert(kg7.counterpoint === 'WZStats ranks no sniper in its top five; no measured full-plate one-shot ranges yet.', 'KG-7 counterpoint drifted');
+assert(kg7.counterpoint.startsWith('WZStats ranks no sniper in its top five; no measured full-plate one-shot ranges yet.'), 'KG-7 counterpoint drifted');
 assert(kg7.builds.map(build => `${build.evidenceType}:${build.mode}:${build.date}`).join() === 'AGG:unverified:2026-11-06,CREATOR:unverified:2026-11-06,OFFICIAL:BR:2026-11-05', 'KG-7 build order drifted');
 assert(kg7.builds[0].note.includes('R04-3K9Y5-JTFYN-8S51') && /max velocity/i.test(kg7.builds[0].note) && /rechamber/i.test(kg7.builds[0].note), 'KG-7 aggregator note drifted');
 assert(/suppressed for long holds/i.test(kg7.builds[1].note), 'KG-7 creator note drifted');
