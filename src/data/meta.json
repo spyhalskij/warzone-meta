@@ -1,9 +1,9 @@
 {
   "schemaVersion": 2,
   "project": "Warzone Meta",
-  "snapshotDate": "2026-12-02",
-  "updatedLabel": "Dec 2, 2026 · afternoon ET",
-  "researchedWindow": "Nov 6, 2026 · afternoon data audit · reads through ~2:26 p.m. ET; TTK tables re-read Nov 7, ~8:20 a.m. ET; sniper role read Nov 7, late morning ET; Kitted usage re-read Nov 10, ~10:00 a.m. ET; Striga X posts and Kitted re-read Nov 12, ~6:40 p.m. ET; Kitted and top-50 X sweep re-read Nov 13, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 15, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 16, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 19, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 24, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 27, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 28, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 30, ~10:00 a.m. ET; Season 1 Reloaded official Warzone notes (posted 11:07 a.m. ET) read Dec 2, ~3:00 p.m. ET, with Kitted (2:45 p.m. ET) and a top-50 X check since 1 p.m. ET",
+  "snapshotDate": "2026-12-03",
+  "updatedLabel": "Dec 3, 2026 · morning ET",
+  "researchedWindow": "Nov 6, 2026 · afternoon data audit · reads through ~2:26 p.m. ET; TTK tables re-read Nov 7, ~8:20 a.m. ET; sniper role read Nov 7, late morning ET; Kitted usage re-read Nov 10, ~10:00 a.m. ET; Striga X posts and Kitted re-read Nov 12, ~6:40 p.m. ET; Kitted and top-50 X sweep re-read Nov 13, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 15, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 16, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 19, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 24, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 27, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 28, ~10:00 a.m. ET; Kitted and top-50 X sweep re-read Nov 30, ~10:00 a.m. ET; Season 1 Reloaded official Warzone notes (posted 11:07 a.m. ET) read Dec 2, ~3:00 p.m. ET, with Kitted (2:45 p.m. ET) and a top-50 X check since 1 p.m. ET; top-50 X sweep (Dec 2, 10 a.m. ET to Dec 3, ~10 a.m. ET) and Kitted (10:01 a.m. ET) read Dec 3",
   "patch": "MW4 / Season 1 Reloaded",
   "season": "Hajin Conflict · Season 1",
   "launch": "Nov 6, 2026 · 12:00 a.m. ET",
@@ -776,15 +776,120 @@
       "date": "Dec 2 · 2:45 p.m. ET",
       "url": "https://kitted.gg/loadout/axion",
       "note": "1 of 22: Ryda, SA DMN-L 30\" barrel, 100 Round Drum, FSS IS300, Locus PX3 Canted, TA Harrow Stock. Mode not stated."
+    },
+    {
+      "id": "kitted-dec3",
+      "label": "Kitted · most-used weapons",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 3 · 10:01 a.m. ET",
+      "url": "https://kitted.gg/meta/most-used-weapons",
+      "note": "25 tracked pros: Osprey 12, VEL 46 11, Axion 5, ISO 5, PPSh-41 5, Striga 3, M4 2, CSG-35 1, Squall 1, Finn 1, MCW 1, Mosin 1, Patriot XMR 1, Rezi 12 1. Kitted dates captures by day only, so a Dec 2 confirmation may predate the 12:12 p.m. ET patch."
+    },
+    {
+      "id": "kitted-axion-dec3",
+      "label": "Kitted · Axion runners",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 3 · read 10:05 a.m. ET",
+      "url": "https://kitted.gg/loadout/axion",
+      "note": "5 of 25: JoeWo, Repullze, Dongy, Ryda, spam (all confirmed Dec 2). FSS IS300 and Locus PX3 Canted 5/5; SA DMN-L 30\" and 40 Round Mag 4/5; FSS Fireline Grip 3/5. Shifty and FifaKill are not counted: their Kitted pages still show MCW + PPSh-41 and Osprey + ISO."
+    },
+    {
+      "id": "kitted-ppsh-dec3",
+      "label": "Kitted · PPSh-41 runners",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 3 · read 10:05 a.m. ET",
+      "url": "https://kitted.gg/loadout/ppsh-41",
+      "note": "5 of 25: Biffle, Jukeyz (Dec 3), Dongy, spam, ShiftyTV (Dec 2). FTAC Silent Recon, Schlager Visiv-5, MT-L5 Jinhwa and 53 Round Mag 4/5. Shifty's Kitted PPSh-41 (Muzzle Brake, Hanbit RDR-Tiger 50 Heavy Barrel, SZ Helios Holo, Quickdraw Stock, Ranger Foregrip) does not match his 6:33 p.m. ET X gunsmith."
+    },
+    {
+      "id": "kitted-csg-dec3",
+      "label": "Kitted · CSG-35 (GalaxyWZ)",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 3 · read 10:05 a.m. ET",
+      "url": "https://kitted.gg/streamer/galaxywz/csg-35",
+      "note": "1 of 25: GalaxyWZ (Dec 3), EXP Forage-Hvy Heavy Silencer, SZ Gen.6 PEQ Bright ADS Laser, XRK Slight Stock Skeleton Stock, 40 Round Mag. Anziety is not on Kitted's panel; Shifty's Kitted page does not show the CSG-35."
+    },
+    {
+      "id": "kitted-xmr-dec3",
+      "label": "Kitted · Patriot XMR (Biffle)",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 3 · read 10:05 a.m. ET",
+      "url": "https://kitted.gg/streamer/biffle/patriot-xmr",
+      "note": "1 of 25: Biffle (Dec 3), EXP Raid Tac 18.5\" Long Barrel, EXP Undertow Gen. 2 Heavy Silencer, Locus PX3 Canted Rifle Scope, Schlager Attack-7 Grip Assault Grip, 50 Round Drum Mag."
+    },
+    {
+      "id": "shifty-axion-dec2",
+      "label": "Shifty on X · Axion gunsmith",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 5:37 p.m. ET",
+      "url": "https://x.com/ShiftyTV_/status/2128257166314504335",
+      "note": "Read off the screenshot: SA DMN-L 30\" (long barrel), FSS IS300 (heavy silencer), FSS Fireline Grip (angled grip), Locus PX3 Canted (rifle scope), 40 Round Mag. Mode not stated."
+    },
+    {
+      "id": "shifty-ppsh-dec2",
+      "label": "Shifty on X · PPSh-41 gunsmith",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 6:33 p.m. ET",
+      "url": "https://x.com/ShiftyTV_/status/2128271383792587110",
+      "note": "Read off the screenshot: Hanbit Chimmuk-Int… (silenced barrel, name cut off), XRK Clutch-LS (dim ADS laser), Hanbit RDW7-F (tactical stock), 7.62 Tokarev High… (ammunition, name cut off), 53 Round Mag. Mode not stated."
+    },
+    {
+      "id": "dongy-axion-ppsh-dec2",
+      "label": "Dongy on X · Axion + PPSh-41 gunsmiths",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 6:42 p.m. ET",
+      "url": "https://x.com/zDongyy/status/2128273571780690065",
+      "note": "\"Season 1 Reloaded Meta\". Axion: same five parts as Shifty's 5:37 p.m. post. PPSh-41: Hanbit RDR-Tiger 5… (heavy long barrel, name cut off), FTAC Silent Recon (heavy silencer), Schlager Visiv-5 (bright ADS laser), MT-L5 Jinhwa (light stock), 53 Round Mag. Warzone class; BR or Resurgence not stated."
+    },
+    {
+      "id": "anziety-csg-dec2",
+      "label": "Anziety on X · CSG-35 gunsmith",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 6:46 p.m. ET",
+      "url": "https://x.com/anzietywz/status/2128274540711325759",
+      "note": "Read off the screenshot: Corio 4DV-3 (flashlight), Rash-90 Heavy Stock (heavy stock), Matuzek Fire-Pro (assault grip), IV-M Hand Stop (assault foregrip), 40 Round Mag. Mode not stated."
+    },
+    {
+      "id": "shifty-classes-dec2",
+      "label": "Shifty on X · \"Season 1 Reloaded Meta Classes\"",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 2 · 11:20 p.m. ET",
+      "url": "https://x.com/ShiftyTV_/status/2128343527771742252",
+      "note": "Four gunsmiths: CSG-35 (same five as Anziety 6:46 p.m.), PPSh-41 and Axion (same as his earlier posts), Patriot XMR: EXP Raid Tac 18.5\" (long barrel), EXP Undertow Gen. … (heavy silencer, name cut off), Locus PX3 Canted, 7.62 NATO High Vel… (ammunition, name cut off), 50 Round Drum Mag. Mode not stated."
+    },
+    {
+      "id": "anziety-classes-dec3",
+      "label": "Anziety on X · \"#1 META CLASSES\"",
+      "kind": "OBSERVED-USE",
+      "date": "Dec 3 · 2:49 a.m. ET",
+      "url": "https://x.com/anzietywz/status/2128396102596739291",
+      "note": "Patriot XMR: EXP Raid Tac 1… (long barrel), EXP Undertow G… (heavy silencer), Locus PX3 Canted, Schlager Attac… (assault grip), 50 Round Drum. CSG-35: Corio 4DV-3, XRK Slight Sto… (skeleton stock), Sakin Contour-… (ergonomic grip), IV-M Hand Stop, 40 Round Mag. Names cut off on the screenshots. Mode not stated."
+    },
+    {
+      "id": "codmunity-axion-dec2",
+      "label": "CODMunity on X · \"Axion is the new #1 long range\"",
+      "kind": "CALC",
+      "date": "Dec 2 · 3:36 p.m. ET",
+      "url": "https://x.com/CODMunityGG/status/2128226805748252992",
+      "note": "Post-patch calculator card (also 12:45 p.m. ET): Axion 595 ms at 0–10 and 10–40 m with SA DMN-L 30\", FSS Fireline Grip, 40 Round Mag. Its nerf cards put the Osprey at 748 ms (35–52 m) and 816 ms (52 m+). Calculator, not a match test."
+    },
+    {
+      "id": "jgod-dec2-nerf",
+      "label": "JGOD on X · post-patch comment",
+      "kind": "CALC",
+      "date": "Dec 2 · 11:14 p.m. ET",
+      "url": "https://x.com/JGODYT/status/2128342060226990339",
+      "note": "\"They did nerf the Warzone meta, but didnt seem like a huge difference after plugging in the numbers.\" No table or numbers published."
     }
   ],
   "sample": {
-    "label": "Kitted rolling panel · Nov 30",
-    "n": 22,
-    "total": 22,
+    "label": "Kitted rolling panel · Dec 3",
+    "n": 25,
+    "total": 25,
     "trackedTotal": 50,
-    "note": "22 tracked streamers qualified under Kitted’s 14-day rule as of 7:35 a.m. ET Nov 30. Not a performance-roster denominator; no population pick rate or mode-specific share is inferred.",
+    "note": "25 tracked streamers qualified under Kitted’s 14-day rule as of 10:01 a.m. ET Dec 3. Not a performance-roster denominator; no population pick rate or mode-specific share is inferred. Kitted dates captures by day only, so some counts may predate the Dec 2 patch.",
     "sourceIds": [
+      "kitted-dec3",
       "kitted-panel",
       "kitted-method"
     ]
@@ -803,39 +908,35 @@
           "role": "Long range · candidate, not map-verified",
           "weapon": "Cronen Osprey",
           "confidence": "Emerging",
-          "summary": "NERFED Dec 2 (damage, headshot, recoil, bullet speed); 13/22 Kitted Dec 2. Re-verify post-patch.",
+          "summary": "Pick held: 12/25 Kitted Dec 3 (15/22 Nov 30). Axion is a fast-signal alternative, not a replacement yet.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only",
           "observed": {
-            "n": 15,
-            "total": 22,
+            "n": 12,
+            "total": 25,
             "names": [
-              "Lenun (roster)",
-              "FifaKill (roster)",
-              "Aydan (roster)",
-              "Kenner (roster)",
-              "FLS (roster)",
-              "Newbz (roster)",
-              "Melvn (roster)",
+              "Aydan",
+              "Metaphor",
+              "Fifakill (roster)",
               "Hisoka (roster)",
-              "Metaphor (roster)",
-              "Dongy (roster)",
-              "Biffle",
-              "Repullze",
+              "Newbz (roster)",
+              "Lenun (roster)",
               "Ketchup",
-              "Krinkz",
-              "jboned"
+              "HalloWFR (roster)",
+              "jboned",
+              "Kenner",
+              "Melvn (roster)",
+              "FLS (roster)"
             ],
-            "date": "2026-11-30",
-            "dateLabel": "Kitted Nov 30",
-            "caveat": "Kitted CSV counts 15/22 at 7:35 a.m. ET Nov 30 (18/23 Nov 29). Off it: Adriann (Mosin + ISO, Nov 29); EmSage and HalloWFR left the panel. Symfuhny, spam, HusKerrs, Jukeyz and HalloWFR also show the Osprey on their own pages but are not counted. IO-556 Tac 18\", FSS IS300 and Locus PX3 on all 15. Rolling 14-day panel, no map/mode tag.",
+            "date": "2026-12-03",
+            "dateLabel": "Kitted Dec 3",
+            "caveat": "Kitted CSV counts 12/25 at 10:01 a.m. ET Dec 3 (13/22 at 2:45 p.m. ET Dec 2; 15/22 Nov 30). Kitted dates captures by day only, so some of the 12 may predate the Dec 2 patch, and FifaKill’s X post (1:46 p.m. ET Dec 2) shows the Axion, not the Osprey. No top-50 pro posted an Osprey gunsmith on X since the patch. Rolling 14-day panel, no map/mode tag.",
             "sourceIds": [
-              "kitted-cronen",
-              "kitted-switches-nov30",
+              "kitted-dec3",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "15 / 22 tracked pros · Kitted Nov 30"
+            "display": "12 / 25 tracked pros · Kitted Dec 3"
           },
           "build": {
             "owner": "Spam",
@@ -881,7 +982,7 @@
               "jgod"
             ]
           },
-          "counterpoint": "PATCH DEC 2 (official) · max damage 31→30, mid 28→26, min 26→24, headshot ×1.23→1.15, recoil +8%, bullet velocity 900→870 m/s. Raven calls it \"a clear outlier\". The pick rests on pre-patch pro use (Kitted 13/22 at 2:45 p.m. ET Dec 2) and pre-patch TTK; keep it until post-patch use is read, but treat it as needing re-verification. It also joins ground loot Dec 2. Far-range calculation and editorial ranks support an Emerging watch only. No map-tagged competitive result or official population statistic establishes a Hajin winner. Tier-16 unlock excludes some early users.",
+          "counterpoint": "DEC 3 · Pick held, change bar not met: the Axion hit the fast-signal bar (FifaKill, Shifty and Dongy posted Axion gunsmiths on X within 24 hours of the patch) and is shown as an Emerging alternative, but Kitted still counts the Osprey on 12/25 vs Axion 5/25 (10:01 a.m. ET Dec 3). CODMunity’s post-patch calculator calls the Axion the new #1 long range (595 ms to 40 m vs Osprey 748–816 ms past 35 m); JGOD said the nerfs didn’t look like a huge difference on paper but posted no numbers. PATCH DEC 2 (official) · max damage 31→30, mid 28→26, min 26→24, headshot ×1.23→1.15, recoil +8%, bullet velocity 900→870 m/s. Raven calls it \"a clear outlier\". The pick rests on pre-patch pro use (Kitted 13/22 at 2:45 p.m. ET Dec 2) and pre-patch TTK; keep it until post-patch use is read, but treat it as needing re-verification. It also joins ground loot Dec 2. Far-range calculation and editorial ranks support an Emerging watch only. No map-tagged competitive result or official population statistic establishes a Hajin winner. Tier-16 unlock excludes some early users.",
           "sourceIds": [
             "official",
             "mw4-launch",
@@ -901,7 +1002,13 @@
             "kitted-switches-nov30",
             "official-s1r",
             "raven-s1r",
-            "kitted-dec2"
+            "kitted-dec2",
+            "kitted-dec3",
+            "codmunity-axion-dec2",
+            "jgod-dec2-nerf",
+            "fifakill-axion-striga",
+            "shifty-axion-dec2",
+            "dongy-axion-ppsh-dec2"
           ],
           "unlock": "Battle Pass tier 16",
           "fullSummary": "Clears the current-gun registry and five-part MW4 compatibility gate. One roster pro plus one supplemental current report; Hajin/Zodiac proof remains absent.",
@@ -972,6 +1079,257 @@
           "reverify": true
         },
         {
+          "id": "br-axion",
+          "role": "Long range · alternative",
+          "roleKey": "long",
+          "placement": "alternative",
+          "evidenceTags": [
+            "PRO",
+            "CALC"
+          ],
+          "whenToPick": "Buffed Dec 2; CODMunity’s calc has it fastest at range. Try it if the nerfed Osprey feels slow past 35m. Emerging.",
+          "weapon": "Axion",
+          "confidence": "Emerging",
+          "summary": "FAST SIGNAL: 3 top-50 pros posted Axion gunsmiths Dec 2; 5/25 Kitted Dec 3. Emerging, not the pick.",
+          "modeUnlabeled": true,
+          "editable": "MW4 · current-game only · pro builds · mode unverified",
+          "observed": {
+            "n": 7,
+            "total": 25,
+            "names": [
+              "Shifty (roster)",
+              "Dongy (roster)",
+              "Fifakill (roster)",
+              "JoeWo",
+              "Repullze",
+              "Ryda",
+              "Spam (roster)"
+            ],
+            "date": "2026-12-03",
+            "dateLabel": "X posts Dec 2 + Kitted Dec 3",
+            "display": "7 named pros · 5/25 Kitted + 3 X gunsmiths (fast signal)",
+            "caveat": "Fast signal (method): FifaKill (1:46 p.m. ET), Shifty (5:37 p.m. ET) and Dongy (6:42 p.m. ET) posted Axion gunsmiths on X on Dec 2, all after the 12:12 p.m. ET patch. Kitted counts 5/25 at 10:01 a.m. ET Dec 3 (JoeWo, Repullze, Dongy, Ryda, spam; 1/22 on Dec 2). Shifty’s and FifaKill’s Kitted pages are stale against their X posts, so 7 distinct pros in all. No post states BR or Resurgence.",
+            "sourceIds": [
+              "fifakill-axion-striga",
+              "shifty-axion-dec2",
+              "dongy-axion-ppsh-dec2",
+              "kitted-axion-dec3",
+              "kitted-dec3"
+            ]
+          },
+          "build": null,
+          "test": {
+            "kind": "CALC",
+            "value": "CODMunity 595 ms to 40m (post-patch calc)",
+            "note": "CODMunity’s post-patch calculator card (Dec 2, 12:45 and 3:36 p.m. ET) shows 595 ms at 0–10 and 10–40 m with the SA DMN-L 30\", FSS Fireline Grip and 40 Round Mag, and calls the Axion the new #1 long range; its nerf cards put the Osprey at 748 ms (35–52 m) and 816 ms (52 m+). A calculator, not a measured match test.",
+            "sourceIds": [
+              "codmunity-axion-dec2"
+            ]
+          },
+          "counterpoint": "EMERGING · FAST SIGNAL, PICK UNCHANGED · Three top-50 pros switched within 24 hours of the patch, which meets the fast-signal bar but not the change bar for the long-range pick: Kitted still counts the Osprey on 12/25 vs Axion 5/25 (10:01 a.m. ET Dec 3). Kitted mismatches: Shifty’s page shows MCW + PPSh-41 and FifaKill’s shows Osprey + ISO, both stale against their X posts. The 595 ms figure is CODMunity’s calculator; JGOD said the nerfs didn’t look like a huge difference after plugging in numbers but posted no table. Buffed Dec 2: mid-range 54.99→59.99 m, min damage 30→32, gun kick −8%, view kick −10%, velocity 880→900 m/s. No post states BR or Resurgence.",
+          "sourceIds": [
+            "official-s1r",
+            "jgod-dec2-nerf",
+            "kitted-panel",
+            "kitted-method",
+            "fifakill-axion-striga",
+            "shifty-axion-dec2",
+            "dongy-axion-ppsh-dec2",
+            "kitted-axion-dec3",
+            "kitted-dec3",
+            "codmunity-axion-dec2"
+          ],
+          "fullSummary": "Emerging long-range alternative on a fast signal: FifaKill, Shifty and Dongy posted Axion gunsmiths on Dec 2 after the patch, and Kitted has 5/25. Build 1 (Shifty and Dongy, Kitted’s most-run set) uses the SA DMN-L 30\" and 40 Round Mag. The Osprey stays the pick until use passes it. Mode unverified.",
+          "builds": [
+            {
+              "id": "axion-shifty",
+              "label": "Axion Build 1",
+              "sourceName": "Shifty (Twisted Minds) on X · Dongy identical",
+              "url": "https://x.com/ShiftyTV_/status/2128257166314504335",
+              "date": "2026-12-02",
+              "dateBasis": "posted 5:37 p.m. ET",
+              "evidenceType": "PRO",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Long-barrel range build read off Shifty’s gunsmith; Dongy posted the same five at 6:42 p.m. ET Dec 2, Shifty repeated it in his 11:20 p.m. ET meta classes, and it is Kitted’s most-run Axion set.",
+              "attachments": [
+                {
+                  "slot": "Barrel",
+                  "name": "SA DMN-L 30\"",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Muzzle",
+                  "name": "FSS IS300",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Underbarrel",
+                  "name": "FSS Fireline Grip",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Optic",
+                  "name": "Locus PX3 Canted",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Magazine",
+                  "name": "40 Round Mag",
+                  "status": "verified-current-catalog"
+                }
+              ]
+            },
+            {
+              "id": "axion-fifakill",
+              "label": "Axion Build 2",
+              "sourceName": "FifaKill on X · “Season 1.5 meta”",
+              "url": "https://x.com/Fifakill_/status/2128199184784535938",
+              "date": "2026-12-02",
+              "dateBasis": "posted 1:46 p.m. ET",
+              "evidenceType": "PRO",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Heavier version read off FifaKill’s gunsmith: Cronen DC-Forge 40 barrel and a 100 Round Drum instead of the 30\" barrel and 40-round mag (his caption suggests the 40 mag if the drum feels too slow).",
+              "attachments": [
+                {
+                  "slot": "Barrel",
+                  "name": "Cronen DC-Forge 40",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Muzzle",
+                  "name": "FSS IS300",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Underbarrel",
+                  "name": "FSS Fireline Grip",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Optic",
+                  "name": "Locus PX3 Canted",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Magazine",
+                  "name": "100 Round Drum",
+                  "status": "verified-current-catalog"
+                }
+              ]
+            }
+          ],
+          "reverify": false
+        },
+        {
+          "id": "br-xmr",
+          "role": "Long range · alternative",
+          "roleKey": "long",
+          "placement": "alternative",
+          "evidenceTags": [
+            "PRO"
+          ],
+          "whenToPick": "Buffed Dec 2 (less kick); the heavier long-range AR with a 50-round drum. Thin sample so far.",
+          "weapon": "Patriot XMR",
+          "confidence": "Emerging",
+          "summary": "Buffed Dec 2; Shifty and Anziety posted it as a meta class; 1/25 Kitted (Biffle). Emerging.",
+          "modeUnlabeled": true,
+          "editable": "MW4 · current-game only · pro builds · mode unverified",
+          "observed": {
+            "n": 3,
+            "total": 26,
+            "names": [
+              "Shifty (roster)",
+              "Anziety (roster)",
+              "Biffle"
+            ],
+            "date": "2026-12-03",
+            "dateLabel": "X posts + Kitted Dec 3",
+            "display": "3 named pros · 1/25 Kitted + 2 X gunsmiths",
+            "caveat": "Shifty (11:20 p.m. ET Dec 2) and Anziety (2:49 a.m. ET Dec 3) posted Patriot XMR gunsmiths on X; Kitted counts 1/25 at 10:01 a.m. ET Dec 3 (Biffle, Dec 3). Mismatch: Anziety is not on Kitted’s panel and Shifty’s Kitted page does not show the XMR. Denominator = Kitted’s 25 + Anziety. No post states BR or Resurgence.",
+            "sourceIds": [
+              "shifty-classes-dec2",
+              "anziety-classes-dec3",
+              "kitted-xmr-dec3",
+              "kitted-dec3"
+            ]
+          },
+          "build": null,
+          "test": null,
+          "counterpoint": "EMERGING · Two top-50 pros posted it within 4 hours, plus Biffle on Kitted, but only 1/25 on Kitted’s panel. Buffed Dec 2: gun kick −10%/−15%, SO 898F 19 recoil control 10→18%. It is also the new default BR Assault loadout. No post states BR or Resurgence.",
+          "sourceIds": [
+            "official-s1r",
+            "kitted-panel",
+            "kitted-method",
+            "shifty-classes-dec2",
+            "anziety-classes-dec3",
+            "kitted-xmr-dec3",
+            "kitted-dec3"
+          ],
+          "fullSummary": "Emerging long-range alternative: Shifty and Anziety posted it as a post-patch meta class, and Biffle runs the identical five on Kitted. Mode unverified.",
+          "builds": [
+            {
+              "id": "xmr-anziety",
+              "label": "Patriot XMR Build 1",
+              "sourceName": "Anziety on X · “#1 META CLASSES” (Biffle identical on Kitted)",
+              "url": "https://x.com/anzietywz/status/2128396102596739291",
+              "date": "2026-12-03",
+              "dateBasis": "posted 2:49 a.m. ET",
+              "evidenceType": "PRO",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Read off Anziety’s gunsmith; three names were cut off and are completed from Shifty’s screenshot (EXP Raid Tac 18.5\") and Biffle’s identical Kitted XMR build (EXP Undertow Gen. 2, Schlager Attack-7 Grip, 50 Round Drum Mag). Variant: Shifty runs 7.62 NATO High Vel… ammunition instead of the Schlager grip.",
+              "attachments": [
+                {
+                  "slot": "Barrel",
+                  "name": "EXP Raid Tac 18.5\"",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Muzzle",
+                  "name": "EXP Undertow Gen. 2",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Optic",
+                  "name": "Locus PX3 Canted",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Rear Grip",
+                  "name": "Schlager Attack-7 Grip",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Magazine",
+                  "name": "50 Round Drum Mag",
+                  "status": "verified-current-catalog"
+                }
+              ],
+              "variant": {
+                "sourceName": "Shifty on X · Season 1 Reloaded Meta Classes",
+                "url": "https://x.com/ShiftyTV_/status/2128343527771742252",
+                "date": "2026-12-02",
+                "evidenceType": "PRO",
+                "note": "Shifty (11:20 p.m. ET Dec 2): same barrel, silencer, scope and drum, with 7.62 NATO High Vel… ammunition (name cut off in screenshot) instead of the rear grip.",
+                "replace": {
+                  "slot": "Rear Grip",
+                  "name": "Schlager Attack-7 Grip"
+                },
+                "with": {
+                  "slot": "Ammunition",
+                  "name": "7.62 NATO High Vel… (name cut off in screenshot)"
+                }
+              }
+            }
+          ],
+          "reverify": false
+        },
+        {
           "id": "br-squall",
           "role": "Long range · alternative",
           "roleKey": "long",
@@ -983,27 +1341,25 @@
           "whenToPick": "Same Cronen parts as the Osprey at a slower fire rate; JGOD calcs it flat to 40m but slower far out.",
           "weapon": "Cronen Squall",
           "confidence": "Testing",
-          "summary": "3 of 22 tracked pros on Kitted Nov 30 (1/22 Nov 28); Ryda joined the panel on it.",
+          "summary": "1/25 Kitted Dec 3 (ScummN); was 3/22 Nov 30. No post-patch X post. Third long-range alternative.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds",
           "observed": {
-            "n": 3,
-            "total": 22,
+            "n": 1,
+            "total": 25,
             "names": [
-              "Ryda (roster)",
-              "ScummN",
-              "GalaxyWZ"
+              "ScummN"
             ],
-            "date": "2026-11-30",
-            "dateLabel": "Kitted Nov 30",
-            "caveat": "Kitted lists 3/22 at 7:35 a.m. ET Nov 30 (2/23 Nov 29): GalaxyWZ (Nov 28), ScummN, Ryda (Nov 29). bbreadman’s own page (Nov 29) shows Squall + Striga but he is not counted (4 at most). Rolling 14-day panel, no map/mode tag.",
+            "date": "2026-12-03",
+            "dateLabel": "Kitted Dec 3",
+            "caveat": "Kitted CSV counts 1/25 at 10:01 a.m. ET Dec 3 (ScummN, last confirmed Dec 1, pre-patch). Ryda (Axion), Newbz and bbreadman have left it; Apathy shows a Dec 3 confirmation on its page but is not counted. Rolling panel, no map/mode tag.",
             "sourceIds": [
+              "kitted-dec3",
               "kitted-squall",
-              "kitted-switches-nov27",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "3 / 22 tracked pros · Kitted Nov 30"
+            "display": "1 / 25 tracked pros · Kitted Dec 3"
           },
           "build": null,
           "test": {
@@ -1015,7 +1371,7 @@
               "codmunity-ttk"
             ]
           },
-          "counterpoint": "PATCH DEC 2 · no listed change to this gun; the MW4-wide firing-sway (−30%) and flinch (−20%) cuts apply to it, so TTK and handling are unmeasured post-patch. Well below the pick bar: Osprey 15/22 vs Squall 3/22 on Kitted (Nov 30). Biffle, Newbz, HusKerrs and Hisoka have all left it since Nov 24. The HusKerrs build below is his Nov 23 record. No X gunsmith post or tournament-tagged build.",
+          "counterpoint": "DEC 3 · Kept as the third long-range alternative (role max three) behind the Axion and Patriot XMR; its Kitted count is down to 1/25 and no pro has posted it since the patch. PATCH DEC 2 · no listed change to this gun; the MW4-wide firing-sway (−30%) and flinch (−20%) cuts apply to it, so TTK and handling are unmeasured post-patch. Well below the pick bar: Osprey 15/22 vs Squall 3/22 on Kitted (Nov 30). Biffle, Newbz, HusKerrs and Hisoka have all left it since Nov 24. The HusKerrs build below is his Nov 23 record. No X gunsmith post or tournament-tagged build.",
           "sourceIds": [
             "kitted-squall",
             "kitted-apathy-squall",
@@ -1026,7 +1382,8 @@
             "codmunity-ttk",
             "kitted-switches-nov27",
             "official-s1r",
-            "raven-s1r"
+            "raven-s1r",
+            "kitted-dec3"
           ],
           "fullSummary": "Testing long-range alternative: still Kitted’s #2 long-range gun, but down to ScummN (plus bbreadman’s own page). The build tab is HusKerrs’ Nov 23 record. Mode unverified.",
           "builds": [
@@ -1078,37 +1435,35 @@
           "role": "Close range · candidate, not map-verified",
           "weapon": "VEL 46",
           "confidence": "Emerging",
-          "summary": "VEL 46 hit lightly Dec 2 (neck/upper torso ×0.95); 12/22 Kitted Dec 2. Re-verify post-patch.",
+          "summary": "Pick held: 11/25 Kitted Dec 3. No top-50 X post of the VEL or ISO since the Dec 2 patch.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds · mode unverified",
           "observed": {
-            "n": 12,
-            "total": 22,
+            "n": 11,
+            "total": 25,
             "names": [
-              "Newbz (roster)",
-              "Metaphor (roster)",
-              "Shifty (roster)",
-              "Hisoka (roster)",
-              "Dongy (roster)",
-              "Aydan (roster)",
-              "Kenner (roster)",
-              "Ryda (roster)",
-              "GalaxyWZ",
               "Swagg",
+              "Aydan",
+              "TeePee",
+              "JoeWo",
+              "Metaphor",
+              "Repullze",
               "ScummN",
-              "Krinkz"
+              "Adriann",
+              "Newbz (roster)",
+              "Ryda",
+              "HalloWFR (roster)",
+              "Kenner"
             ],
-            "date": "2026-11-30",
-            "dateLabel": "Kitted Nov 30",
-            "caveat": "Kitted CSV counts 12/22 at 7:35 a.m. ET Nov 30 (9/23 Nov 29, 8/22 Nov 28). In on their own pages: Kenner and Krinkz from the ISO, Aydan from the Striga (all Nov 29), Ryda new to the panel (Nov 29). Swagg’s listed VEL build shows Osprey parts and Krinkz’s shows parts that aren’t VEL attachments, so 10 have a clean VEL build. HusKerrs, spam, Symfuhny and HalloWFR also show it on their own pages (17 on own pages vs ISO 11). Rolling panel, no map/mode tag.",
+            "date": "2026-12-03",
+            "dateLabel": "Kitted Dec 3",
+            "caveat": "Kitted CSV counts 11/25 at 10:01 a.m. ET Dec 3 (12/22 Nov 30), but its VEL page lists 12 runners (the 12 named here); Swagg’s VEL record has shown Osprey parts before. Dongy, Shifty and spam moved off it Dec 2 (PPSh-41 / Axion). No top-50 pro has posted a VEL gunsmith on X since the patch. Rolling panel, no map/mode tag.",
             "sourceIds": [
-              "kitted-vel-nov30",
-              "kitted-switches-nov30",
-              "shifty-vel-nov27",
+              "kitted-dec3",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "12 / 22 tracked pros · Kitted Nov 30"
+            "display": "11 / 25 tracked pros · Kitted Dec 3"
           },
           "build": {
             "owner": "Shifty",
@@ -1152,7 +1507,7 @@
               "jgod"
             ]
           },
-          "counterpoint": "DISAGREEMENT · Pick rests on Kitted pro use: VEL 12/22 vs ISO 8/22 (Nov 30), and 17 vs 11 on pros’ own pages. CODMunity’s calculator (updated Nov 30) also has the VEL slightly faster than the ISO in every band (567 vs 585 ms at 0–10m); JGOD’s launch calc favors the ISO inside 15m. Aggregators disagree: WZStats (Nov 30) still ranks the ISO #1 close and the VEL #3; WarzoneLoadout (Nov 25) has the Striga #1. Kenner has switched between the ISO and VEL four times since Nov 21. Kitted’s panel has no map/mode tag. PATCH DEC 2 (official) · neck and upper-torso multipliers 1→0.95 (−5%); no base damage or range change. It also replaces the ISO as the default BR Stalker loadout. Smallest nerf of the close-range three; its Kitted count (12/22 at 2:45 p.m. ET Dec 2) is not yet post-patch evidence.",
+          "counterpoint": "DISAGREEMENT · Pick rests on Kitted pro use: VEL 12/22 vs ISO 8/22 (Nov 30), and 17 vs 11 on pros’ own pages. CODMunity’s calculator (updated Nov 30) also has the VEL slightly faster than the ISO in every band (567 vs 585 ms at 0–10m); JGOD’s launch calc favors the ISO inside 15m. Aggregators disagree: WZStats (Nov 30) still ranks the ISO #1 close and the VEL #3; WarzoneLoadout (Nov 25) has the Striga #1. Kenner has switched between the ISO and VEL four times since Nov 21. Kitted’s panel has no map/mode tag. PATCH DEC 2 (official) · neck and upper-torso multipliers 1→0.95 (−5%); no base damage or range change. It also replaces the ISO as the default BR Stalker loadout. Smallest nerf of the close-range three; its Kitted count (12/22 at 2:45 p.m. ET Dec 2) is not yet post-patch evidence. DEC 3 · Still the pick on Kitted (11/25), but zero top-50 X posts of the VEL or ISO since the patch, while two pros each posted the PPSh-41 and CSG-35. Both are now shown as Emerging alternatives; neither meets the change bar.",
           "sourceIds": [
             "official",
             "mw4-launch",
@@ -1185,7 +1540,8 @@
             "kitted-switches-nov30",
             "official-s1r",
             "raven-s1r",
-            "kitted-dec2"
+            "kitted-dec2",
+            "kitted-dec3"
           ],
           "fullSummary": "Emerging close-range pick on pro adoption: Kitted’s #1 close-range gun at 12/22 (Nov 30), four ahead of the ISO. The most-run VEL parts are exactly the five on Shifty’s Nov 27 X gunsmith (VB-46 Series 11, FSS Crackdown, EXP U-Turn Stock, 60 Round Drum, Schlager Visiv-5); Aydan runs the same set. Hisoka’s Hajin BR gunsmith shows four of them. Mode unverified.",
           "roleKey": "close",
@@ -1590,9 +1946,10 @@
             ],
             "date": "2026-11-06",
             "dateLabel": "Launch-week post",
-            "caveat": "One pro source so far. Mode unverified.",
+            "caveat": "One pro source so far. Mode unverified. Kitted Dec 3 (10:01 a.m. ET): 1/25 (Adriann, Dec 2).",
             "sourceIds": [
-              "fifakill-mosin"
+              "fifakill-mosin",
+              "kitted-dec3"
             ],
             "display": "1 pro source"
           },
@@ -1602,7 +1959,8 @@
           "sourceIds": [
             "fifakill-mosin",
             "official-s1r",
-            "raven-s1r"
+            "raven-s1r",
+            "kitted-dec3"
           ],
           "fullSummary": "AG pro Fifakill's launch-week Mosin. One source so far, mode unverified. Long-range marksman setup; Fifakill compares it to the original Warzone Kar98k.",
           "builds": [
@@ -1875,32 +2233,28 @@
           ],
           "weapon": "ISO Nightshade",
           "confidence": "Emerging",
-          "summary": "NERFED Dec 2 (damage, range, ADS 175→185 ms); 7/22 Kitted Dec 2. Re-verify post-patch.",
+          "summary": "Nerfed Dec 2; 5/25 Kitted Dec 3 (8/22 Nov 30). No top-50 X post since the patch.",
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds · mode unverified",
           "observed": {
-            "n": 8,
-            "total": 22,
+            "n": 5,
+            "total": 25,
             "names": [
-              "FifaKill (roster)",
+              "Fifakill (roster)",
               "Lenun (roster)",
-              "FLS (roster)",
-              "Biffle",
-              "Repullze",
-              "Adriann",
               "Ketchup",
-              "jboned"
+              "jboned",
+              "FLS (roster)"
             ],
-            "date": "2026-11-30",
-            "dateLabel": "Kitted Nov 30",
-            "caveat": "Kitted CSV counts 8/22 at 7:35 a.m. ET Nov 30 (10/23 Nov 29). Off it: Kenner and Krinkz (VEL, Nov 29); EmSage left the panel. In: FifaKill (Nov 30). Apathy, TeePee and EmSage show the ISO on their own pages but are not counted (11 on own pages). ZLR Carbon-900 8/8, 40 Round Mag 6/8, Demo STP-1 5/8. Rolling panel, no map/mode tag.",
+            "date": "2026-12-03",
+            "dateLabel": "Kitted Dec 3",
+            "caveat": "Kitted CSV counts 5/25 at 10:01 a.m. ET Dec 3 (8/22 Nov 30). Off it: Biffle (PPSh-41/Patriot XMR), Adriann, Repullze. Lenun’s last confirmation is Nov 27, pre-patch. ZLR Carbon-900 5/5. No top-50 pro posted an ISO gunsmith on X since the patch. Rolling panel, no map/mode tag.",
             "sourceIds": [
-              "kitted-iso-nov30",
-              "kitted-switches-nov30",
+              "kitted-dec3",
               "kitted-panel",
               "kitted-method"
             ],
-            "display": "8 / 22 tracked pros · Kitted Nov 30"
+            "display": "5 / 25 tracked pros · Kitted Dec 3"
           },
           "build": {
             "owner": "jboned",
@@ -1944,7 +2298,7 @@
               "jgod"
             ]
           },
-          "counterpoint": "PATCH DEC 2 (official) · max damage 34→32, max-damage range 14→12.52 m, mid damage 30→29 with its range 24→21.01 m, ADS 175→185 ms; min damage unchanged at 23. Largest nerf of the close-range three. Kitted 7/22 at 2:45 p.m. ET Dec 2. DISAGREEMENT · Below the pick bar on Kitted: VEL 12/22 vs ISO 8/22 (Nov 30). WZStats (Nov 30) still ranks the ISO #1 close; JGOD’s launch calc favors it inside 15m, while CODMunity’s calculator has the VEL slightly faster in every band (567 vs 585 ms at 0–10m).",
+          "counterpoint": "DEC 3 · Kept as an alternative on Kitted use (5/25, tied with the PPSh-41), not on new posts. PATCH DEC 2 (official) · max damage 34→32, max-damage range 14→12.52 m, mid damage 30→29 with its range 24→21.01 m, ADS 175→185 ms; min damage unchanged at 23. Largest nerf of the close-range three. Kitted 7/22 at 2:45 p.m. ET Dec 2. DISAGREEMENT · Below the pick bar on Kitted: VEL 12/22 vs ISO 8/22 (Nov 30). WZStats (Nov 30) still ranks the ISO #1 close; JGOD’s launch calc favors it inside 15m, while CODMunity’s calculator has the VEL slightly faster in every band (567 vs 585 ms at 0–10m).",
           "sourceIds": [
             "jgod",
             "wzstats-iso-close",
@@ -1965,7 +2319,8 @@
             "kitted-jboned-iso",
             "official-s1r",
             "raven-s1r",
-            "kitted-dec2"
+            "kitted-dec2",
+            "kitted-dec3"
           ],
           "fullSummary": "Emerging close-range alternative after leading pro use Nov 28–29. Every counted runner uses the ZLR Carbon-900; the most-run set is now jboned’s (FSS Crackdown, EXP G2-44 Stock, Demo STP-1, 40 Round Mag). Mode unverified.",
           "builds": [
@@ -2090,14 +2445,14 @@
               ]
             }
           ],
-          "whenToPick": "When you want the Carbon-900 range build; every counted ISO runner uses that barrel, and WZStats still ranks it #1 close.",
+          "whenToPick": "If you prefer the Carbon-900 range build; still 5/25 on Kitted after the Dec 2 nerf, but no pro has posted it since.",
           "reverify": true
         },
         {
           "id": "br-striga",
-          "role": "Close range · alternative",
+          "role": "Close range · moved out of alternatives Dec 3",
           "roleKey": "close",
-          "placement": "alternative",
+          "placement": "withdrawn",
           "evidenceTags": [
             "PRO",
             "CALC"
@@ -2109,24 +2464,22 @@
           "modeUnlabeled": true,
           "editable": "MW4 · current-game only · pro builds",
           "observed": {
-            "n": 4,
-            "total": 24,
+            "n": 3,
+            "total": 25,
             "names": [
-              "Almond (X)",
-              "Shifty (X)",
-              "Melvn (roster)",
-              "JoeWo"
+              "Hisoka (roster)",
+              "bbreadman",
+              "Melvn (roster)"
             ],
-            "date": "2026-11-30",
-            "dateLabel": "X posts + Kitted Nov 30",
-            "caveat": "Almond (Nov 11, 1:34 a.m. ET) and Shifty (Nov 12, 4:04 p.m. ET) posted Striga gunsmiths on X; Kitted’s CSV counts 2/22 at 7:35 a.m. ET Nov 30 (JoeWo, Melvn). Aydan moved to the VEL and FifaKill to the ISO (Nov 29–30); Shifty now runs MCW + VEL. bbreadman (Nov 29) and Jukeyz (Nov 30) show it on their own pages. Denominator = Kitted’s 22-pro panel + the 2 off-panel posters.",
+            "date": "2026-12-03",
+            "dateLabel": "Kitted Dec 3",
+            "caveat": "Kitted CSV counts 3/25 at 10:01 a.m. ET Dec 3: Hisoka and Melvn (last confirmed Dec 1, pre-patch) and bbreadman (Dec 2). FifaKill posted a Striga gunsmith on X at 1:46 p.m. ET Dec 2. Rolling panel, no map/mode tag.",
             "sourceIds": [
-              "almond-striga",
-              "shifty-striga",
-              "kitted-striga",
+              "kitted-dec3",
+              "fifakill-axion-striga",
               "kitted-panel"
             ],
-            "display": "4 named pros · 2/22 Kitted + 2 X posts"
+            "display": "3 / 25 tracked pros · Kitted Dec 3"
           },
           "build": null,
           "test": {
@@ -2138,7 +2491,7 @@
               "codmunity-ttk"
             ]
           },
-          "counterpoint": "PATCH DEC 2 (official) · max damage 45→44, mid 41→39, mid-damage range 22.99→21.51 m; max-damage range and min damage unchanged. FifaKill posted a Striga gunsmith at 1:46 p.m. ET Dec 2 (GW Sender 500, FTAC Silent Recon, Slimline Elite, Matuzek 532-L Grip, 50 Round Drum) beside the Axion. Pick bar not met: on Kitted’s panel the VEL leads 12/22 and the ISO 8/22 vs Striga 2/22 (Nov 30). Almond calls the Striga a pre-aim/strafe gun and points to ISO or VEL for movement. Shifty’s build is from a Resurgence event; BR use is not separately shown. Calculators still disagree (JGOD 553 ms at 0m, CODMunity 617 ms at 0–10m).",
+          "counterpoint": "MOVED OUT DEC 3 · The close-range role holds one pick plus at most three alternatives, and the PPSh-41 (5/25 Kitted + Shifty and Dongy gunsmiths), ISO (5/25 Kitted) and CSG-35 (1/25 Kitted + Shifty and Anziety gunsmiths, all post-patch) have more current evidence. The Striga was nerfed Dec 2, has 3/25 on Kitted (two of them last confirmed Dec 1, before the patch) and one post-patch X post (FifaKill, 1:46 p.m. ET Dec 2). Its builds and sources are kept; it can return if post-patch use grows. PATCH DEC 2 (official) · max damage 45→44, mid 41→39, mid-damage range 22.99→21.51 m; max-damage range and min damage unchanged. FifaKill posted a Striga gunsmith at 1:46 p.m. ET Dec 2 (GW Sender 500, FTAC Silent Recon, Slimline Elite, Matuzek 532-L Grip, 50 Round Drum) beside the Axion. Pick bar not met: on Kitted’s panel the VEL leads 12/22 and the ISO 8/22 vs Striga 2/22 (Nov 30). Almond calls the Striga a pre-aim/strafe gun and points to ISO or VEL for movement. Shifty’s build is from a Resurgence event; BR use is not separately shown. Calculators still disagree (JGOD 553 ms at 0m, CODMunity 617 ms at 0–10m).",
           "sourceIds": [
             "almond-striga",
             "shifty-striga",
@@ -2151,7 +2504,8 @@
             "official-s1r",
             "raven-s1r",
             "kitted-dec2",
-            "fifakill-axion-striga"
+            "fifakill-axion-striga",
+            "kitted-dec3"
           ],
           "fullSummary": "Emerging alternative: the fastest-growing SMG among pros on Nov 11–13. Kitted's 6-runner consensus (50 Round Drum Mag, Wire Stock, GW Sender 500, FTAC Silent Recon, Slimline Elite) now matches Almond's build tab. Pick it for raw close-range TTK when you can pre-aim; take the VEL or ISO if you need movement. Mode unverified.",
           "builds": [
@@ -2276,7 +2630,273 @@
               ]
             }
           ],
-          "reverify": true
+          "reverify": true,
+          "archived": true,
+          "withdrawnOn": "2026-12-03"
+        },
+        {
+          "id": "br-ppsh",
+          "role": "Close range · alternative",
+          "roleKey": "close",
+          "placement": "alternative",
+          "evidenceTags": [
+            "PRO"
+          ],
+          "whenToPick": "Buffed Dec 2 (range, ADS 210→200 ms); tied with the ISO on Kitted and the only one with new pro posts. 53-round mag.",
+          "weapon": "PPSh-41",
+          "confidence": "Emerging",
+          "summary": "Buffed Dec 2; 5/25 Kitted Dec 3 plus Shifty and Dongy gunsmiths on X. Emerging.",
+          "modeUnlabeled": true,
+          "editable": "MW4 · current-game only · pro builds · mode unverified",
+          "observed": {
+            "n": 5,
+            "total": 25,
+            "names": [
+              "Biffle",
+              "Jukeyz",
+              "Shifty (roster)",
+              "Dongy (roster)",
+              "Spam (roster)"
+            ],
+            "date": "2026-12-03",
+            "dateLabel": "Kitted Dec 3 + X posts",
+            "display": "5 / 25 tracked pros · Kitted Dec 3 + 2 X gunsmiths",
+            "caveat": "Kitted counts 5/25 at 10:01 a.m. ET Dec 3 (new; 0 on Dec 2): Biffle, Jukeyz (Dec 3), Dongy, spam, ShiftyTV (Dec 2). Shifty (6:33 p.m. ET) and Dongy (6:42 p.m. ET) posted PPSh-41 gunsmiths on X Dec 2. Mismatch: Shifty’s Kitted PPSh-41 build differs from his X gunsmith in every slot. No post states BR or Resurgence.",
+            "sourceIds": [
+              "shifty-ppsh-dec2",
+              "dongy-axion-ppsh-dec2",
+              "kitted-ppsh-dec3",
+              "kitted-dec3"
+            ]
+          },
+          "build": null,
+          "test": null,
+          "counterpoint": "EMERGING · Two top-50 X gunsmiths plus 5/25 on Kitted, all new since the patch, but the VEL still leads Kitted at 11/25, so the pick does not change. Buffed Dec 2: max-damage range 10.01→11 m, mid range 19.99→20.98 m, ADS 210→200 ms. No calculator or measured TTK post-patch yet. No post states BR or Resurgence.",
+          "sourceIds": [
+            "official-s1r",
+            "kitted-panel",
+            "kitted-method",
+            "shifty-ppsh-dec2",
+            "dongy-axion-ppsh-dec2",
+            "kitted-ppsh-dec3",
+            "kitted-dec3"
+          ],
+          "fullSummary": "Emerging close-range alternative: the strongest new close-range evidence since the patch (5/25 Kitted, Shifty and Dongy gunsmiths on X). Mode unverified.",
+          "builds": [
+            {
+              "id": "ppsh-dongy",
+              "label": "PPSh-41 Build 1",
+              "sourceName": "Dongy on X · “Season 1 Reloaded Meta”",
+              "url": "https://x.com/zDongyy/status/2128273571780690065",
+              "date": "2026-12-02",
+              "dateBasis": "posted 6:42 p.m. ET",
+              "evidenceType": "PRO",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Read off Dongy’s gunsmith; the barrel name is cut off on the screenshot. Matches Kitted’s most-run PPSh-41 muzzle, laser, stock and mag (4/5 runners).",
+              "attachments": [
+                {
+                  "slot": "Barrel",
+                  "name": "Hanbit RDR-Tiger 5… (name cut off in screenshot)",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Muzzle",
+                  "name": "FTAC Silent Recon",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Laser",
+                  "name": "Schlager Visiv-5",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Stock",
+                  "name": "MT-L5 Jinhwa",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Magazine",
+                  "name": "53 Round Mag",
+                  "status": "verified-current-catalog"
+                }
+              ]
+            },
+            {
+              "id": "ppsh-shifty",
+              "label": "PPSh-41 Build 2",
+              "sourceName": "Shifty (Twisted Minds) on X",
+              "url": "https://x.com/ShiftyTV_/status/2128271383792587110",
+              "date": "2026-12-02",
+              "dateBasis": "posted 6:33 p.m. ET",
+              "evidenceType": "PRO",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Integrally silenced barrel build read off Shifty’s gunsmith (muzzle blocked by the barrel); two names are cut off on the screenshot. He repeated it in his 11:20 p.m. ET meta classes.",
+              "attachments": [
+                {
+                  "slot": "Barrel",
+                  "name": "Hanbit Chimmuk-Int… (name cut off in screenshot)",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Laser",
+                  "name": "XRK Clutch-LS",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Stock",
+                  "name": "Hanbit RDW7-F",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Ammunition",
+                  "name": "7.62 Tokarev High… (name cut off in screenshot)",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Magazine",
+                  "name": "53 Round Mag",
+                  "status": "verified-current-catalog"
+                }
+              ]
+            }
+          ],
+          "reverify": false
+        },
+        {
+          "id": "br-csg35",
+          "role": "Close range · alternative",
+          "roleKey": "close",
+          "placement": "alternative",
+          "evidenceTags": [
+            "PRO"
+          ],
+          "whenToPick": "Buffed Dec 2 (max damage 26→27); two pros posted the same handling build. Kitted use is thin (1/25).",
+          "weapon": "CSG-35",
+          "confidence": "Emerging",
+          "summary": "Buffed Dec 2; Shifty and Anziety posted the same gunsmith. Only 1/25 on Kitted (GalaxyWZ). Emerging.",
+          "modeUnlabeled": true,
+          "editable": "MW4 · current-game only · pro builds · mode unverified",
+          "observed": {
+            "n": 3,
+            "total": 26,
+            "names": [
+              "Anziety (roster)",
+              "Shifty (roster)",
+              "GalaxyWZ"
+            ],
+            "date": "2026-12-03",
+            "dateLabel": "X posts + Kitted Dec 3",
+            "display": "3 named pros · 1/25 Kitted + 2 X gunsmiths",
+            "caveat": "Anziety (6:46 p.m. ET Dec 2, and a variant 2:49 a.m. ET Dec 3) and Shifty (11:20 p.m. ET Dec 2) posted CSG-35 gunsmiths on X. Kitted counts only 1/25 at 10:01 a.m. ET Dec 3 (GalaxyWZ, a different build). Mismatch: Anziety is not on Kitted’s panel and Shifty’s Kitted page does not show the CSG-35. Denominator = Kitted’s 25 + Anziety. No post states BR or Resurgence.",
+            "sourceIds": [
+              "anziety-csg-dec2",
+              "shifty-classes-dec2",
+              "anziety-classes-dec3",
+              "kitted-csg-dec3",
+              "kitted-dec3"
+            ]
+          },
+          "build": null,
+          "test": null,
+          "counterpoint": "EMERGING · Two top-50 X posts (one pro twice) but only 1/25 on Kitted, and GalaxyWZ’s Kitted build (EXP Forage-Hvy, SZ Gen.6 PEQ, XRK Slight Stock, 40 Round Mag) shares only the stock and mag with Build 2. Buffed Dec 2: max damage 26→27, max-damage range 11→11.48 m; it also drops in ground loot now. No calculator or measured TTK post-patch yet. No post states BR or Resurgence.",
+          "sourceIds": [
+            "official-s1r",
+            "kitted-panel",
+            "kitted-method",
+            "anziety-csg-dec2",
+            "shifty-classes-dec2",
+            "anziety-classes-dec3",
+            "kitted-csg-dec3",
+            "kitted-dec3"
+          ],
+          "fullSummary": "Emerging close-range alternative: Shifty and Anziety posted the same post-patch CSG-35 class. Kitted barely tracks it yet (1/25). Mode unverified.",
+          "builds": [
+            {
+              "id": "csg-anziety",
+              "label": "CSG-35 Build 1",
+              "sourceName": "Anziety on X · Shifty identical",
+              "url": "https://x.com/anzietywz/status/2128274540711325759",
+              "date": "2026-12-02",
+              "dateBasis": "posted 6:46 p.m. ET",
+              "evidenceType": "PRO",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Read off Anziety’s gunsmith; Shifty posted the same five in his 11:20 p.m. ET meta classes. The flashlight sits in the slot where the laser goes; no muzzle or optic.",
+              "attachments": [
+                {
+                  "slot": "Laser",
+                  "name": "Corio 4DV-3",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Stock",
+                  "name": "Rash-90 Heavy Stock",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Rear Grip",
+                  "name": "Matuzek Fire-Pro",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Underbarrel",
+                  "name": "IV-M Hand Stop",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Magazine",
+                  "name": "40 Round Mag",
+                  "status": "verified-current-catalog"
+                }
+              ]
+            },
+            {
+              "id": "csg-anziety-2",
+              "label": "CSG-35 Build 2",
+              "sourceName": "Anziety on X · “#1 META CLASSES”",
+              "url": "https://x.com/anzietywz/status/2128396102596739291",
+              "date": "2026-12-03",
+              "dateBasis": "posted 2:49 a.m. ET",
+              "evidenceType": "PRO",
+              "mode": "unverified",
+              "complete": true,
+              "proUseReported": true,
+              "note": "Anziety’s later set: skeleton stock and ergonomic grip instead of the heavy stock and Fire-Pro. XRK Slight Stock is completed from GalaxyWZ’s Kitted CSG-35; the grip name is cut off on the screenshot.",
+              "attachments": [
+                {
+                  "slot": "Laser",
+                  "name": "Corio 4DV-3",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Stock",
+                  "name": "XRK Slight Stock",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Rear Grip",
+                  "name": "Sakin Contour-… (name cut off in screenshot)",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Underbarrel",
+                  "name": "IV-M Hand Stop",
+                  "status": "verified-current-catalog"
+                },
+                {
+                  "slot": "Magazine",
+                  "name": "40 Round Mag",
+                  "status": "verified-current-catalog"
+                }
+              ]
+            }
+          ],
+          "reverify": false
         }
       ],
       "roles": [
@@ -2286,8 +2906,9 @@
           "label": "Close range",
           "pickId": "br-vel",
           "alternativeIds": [
+            "br-ppsh",
             "br-iso",
-            "br-striga"
+            "br-csg35"
           ]
         },
         {
@@ -2296,6 +2917,8 @@
           "label": "Long range",
           "pickId": "br-cronen",
           "alternativeIds": [
+            "br-axion",
+            "br-xmr",
             "br-squall"
           ]
         },
@@ -2729,6 +3352,23 @@
     }
   ],
   "changelog": [
+    {
+      "date": "Dec 3, 2026 · morning ET",
+      "title": "Axion fast signal: Emerging long-range alternative; PPSh-41, CSG-35 and Patriot XMR Emerging; picks held",
+      "text": "Within 24 hours of Season 1 Reloaded, three top-50 pros posted Axion gunsmiths on X (FifaKill 1:46 p.m., Shifty 5:37 p.m., Dongy 6:42 p.m. ET Dec 2), which meets the fast-signal bar, and Kitted now counts the Axion on 5/25 (10:01 a.m. ET Dec 3). The Axion is added as an Emerging long-range alternative; the Cronen Osprey stays the pick because the change bar is not met (Kitted still 12/25). Shifty and Dongy posted the PPSh-41 (5/25 Kitted), Anziety and Shifty the CSG-35 (1/25 Kitted) and Shifty and Anziety the Patriot XMR (1/25 Kitted); all three are Emerging alternatives. The VEL 46 stays the close-range pick on Kitted use (11/25), though no top-50 pro has posted a VEL or ISO since the patch. Close alternatives are now PPSh-41, ISO (5/25) and CSG-35; the Wz.55 Striga moves out (3/25 Kitted, two of them pre-patch, one post-patch X post) because a role holds at most three. Long alternatives: Axion, Patriot XMR, Cronen Squall (1/25). No post states BR or Resurgence. JGOD (11:14 p.m. ET Dec 2) said the nerfs didn’t seem like a huge difference after plugging in the numbers, but posted no table.",
+      "sourceIds": [
+        "fifakill-axion-striga",
+        "shifty-axion-dec2",
+        "dongy-axion-ppsh-dec2",
+        "shifty-ppsh-dec2",
+        "anziety-csg-dec2",
+        "shifty-classes-dec2",
+        "anziety-classes-dec3",
+        "kitted-dec3",
+        "codmunity-axion-dec2",
+        "jgod-dec2-nerf"
+      ]
+    },
     {
       "date": "Dec 2, 2026 · afternoon ET",
       "title": "Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL: picks held, all flagged to re-verify",

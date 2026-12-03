@@ -1,6 +1,6 @@
 ---
 import type { GameMode, MetaData } from '../data/types';
-import { rolesFor, sourcesFor, latestSourceDate } from '../data/meta';
+import { rolesFor, sourcesFor, latestSourceDate, formatDate } from '../data/meta';
 import RoleGroup from './RoleGroup.astro';
 import SourceLinks from './SourceLinks.astro';
 interface Props { mode: GameMode; meta: MetaData; }
@@ -32,7 +32,7 @@ const jumpLabel = (key: string) => key === 'legacy' ? 'Legacy' : key === 'close'
         {withdrawn.map(card => (
           <section>
             <h3>{card.weapon}</h3>
-            <p class="caveat-line">Withdrawn · Nov 6</p>
+            <p class="caveat-line">Withdrawn · {card.withdrawnOn ? formatDate(card.withdrawnOn) : 'Nov 6'}</p>
             <p>{card.counterpoint}</p>
             <SourceLinks sources={sourcesFor(card.sourceIds.slice(-2))} />
           </section>

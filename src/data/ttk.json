@@ -1460,6 +1460,7 @@
     }
   ],
   "known_gaps": [
+    "Dec 3: no post-patch TTK table yet. JGOD (11:14 p.m. ET Dec 2) said the Season 1 Reloaded nerfs \"didnt seem like a huge difference after plugging in the numbers\" but published no numbers; CODMunity’s post-patch calculator card puts the buffed Axion at 595 ms to 40 m. Neither is added as a TTK row until a full table is published.",
     "Dec 2 Season 1 Reloaded changed damage or handling for the Osprey (31/28/26 to 30/26/24, headshot 1.23 to 1.15, +8% recoil, 900 to 870 m/s), ISO (34/30 to 32/29, ADS 175 to 185 ms), Striga (45/41 to 44/39), VEL 46 (neck and upper torso ×0.95), Axion, PPSh-41, CSG-35 and Patriot XMR, plus ~30% less firing sway on all MW4 guns. Every TTK row below is pre-patch for those guns until retested.",
     "All TTK figures predate the Nov 11 hitscan/ballistics update (true hitscan ~35 m avg, long-range bullets 34 ms sooner); mid/long-range numbers need a retest",
     "No TTK for shotguns (Rezi 12, Warlord) from any source",

@@ -115,8 +115,8 @@ for (const mode of ['br', 'res']) {
   }
 }
 const brRoles = Object.fromEntries(meta.modes.br.roles.map(role => [role.key, role]));
-assert(brRoles.close.pickId === 'br-vel' && brRoles.close.alternativeIds.join() === 'br-iso,br-striga', 'BR close group must be VEL (pick, Nov 30) plus ISO and Striga');
-assert(brRoles.long.pickId === 'br-cronen' && brRoles.long.alternativeIds.join() === 'br-squall', 'Cronen Osprey stays the pick with the Cronen Squall as its alternative (Nov 19)');
+assert(brRoles.close.pickId === 'br-vel' && brRoles.close.alternativeIds.join() === 'br-ppsh,br-iso,br-csg35', 'BR close group must be VEL (pick, Nov 30) plus PPSh-41, ISO and CSG-35 (Dec 3)');
+assert(brRoles.long.pickId === 'br-cronen' && brRoles.long.alternativeIds.join() === 'br-axion,br-xmr,br-squall', 'Cronen Osprey stays the pick; Axion (fast signal), Patriot XMR and Squall are its alternatives (Dec 3)');
 assert(brRoles.support.pickId === 'br-han' && brRoles.support.alternativeIds.length === 0, 'Han stays a pick with no alternatives');
 assert(brRoles.legacy.pickId === 'br-voyak' && brRoles.legacy.alternativeIds.length === 0, 'Voyak stays a pick with no alternatives');
 assert(brRoles.sniper.pickId === 'br-kg7' && brRoles.sniper.alternativeIds.join() === 'br-mosin', 'KG-7 is the BR sniper pick and Mosin is the alternative');
@@ -127,15 +127,21 @@ assert(vel.counterpoint.startsWith('DISAGREEMENT') && vel.sourceIds.includes('hi
 for (const id of ['br-iso']) {
   const card = byId.get(id);
   assert(card.confidence === 'Emerging' && card.placement === 'alternative' && card.modeUnlabeled === true, `${id}: Emerging alternative stays mode-unverified (Nov 30)`);
-  assert(card.observed.n === 8 && card.observed.total === 22 && card.observed.names.length === 8, `${id}: ISO sample is 8/22 named pros (Nov 30)`);
+  assert(card.observed.n === 5 && card.observed.total === 25 && card.observed.names.length === 5, `${id}: ISO sample is 5/25 named pros (Dec 3)`);
   assert(Array.isArray(card.builds) && card.builds.length > 0, `${id}: show the sourced build`);
   assert(card.builds.every(build => build.mode === 'unverified'), `${id}: do not assign a mode the source did not`);
 }
 const striga = byId.get('br-striga');
-assert(striga.confidence === 'Emerging' && striga.placement === 'alternative' && striga.modeUnlabeled === true, 'Striga is an Emerging, mode-flagged alternative (Nov 12 evening)');
-assert(striga.observed.n === 4 && striga.observed.names.length === 4, 'Striga sample is 4 named pros (Nov 30)');
-assert(vel.confidence === 'Emerging' && vel.placement === 'pick' && vel.modeUnlabeled === true && vel.observed.n === 12 && vel.observed.total === 22 && vel.observed.names.length === 12, 'VEL is the Emerging, mode-unverified close pick at 12/22 (Nov 30)');
-assert(byId.get('br-squall').confidence === 'Testing' && byId.get('br-squall').observed.n === 3 && byId.get('br-cronen').observed.n === 15, 'Squall Testing 3/22, Osprey 15/22 (Nov 30)');
+assert(striga.placement === 'withdrawn' && striga.archived === true && striga.withdrawnOn === '2026-12-03' && striga.counterpoint.startsWith('MOVED OUT DEC 3'), 'Striga moved out of the close alternatives with a dated reason (Dec 3)');
+assert(striga.observed.n === 3 && striga.observed.names.length === 3, 'Striga sample is 3/25 Kitted (Dec 3)');
+assert(vel.confidence === 'Emerging' && vel.placement === 'pick' && vel.modeUnlabeled === true && vel.observed.n === 11 && vel.observed.total === 25 && vel.observed.names.length === 12 && /lists 12 runners/.test(vel.observed.caveat), 'VEL is the Emerging, mode-unverified close pick at 11/25 Kitted CSV, 12 named on its page (Dec 3)');
+assert(byId.get('br-squall').confidence === 'Testing' && byId.get('br-squall').observed.n === 1 && byId.get('br-cronen').observed.n === 12 && byId.get('br-cronen').observed.total === 25, 'Squall Testing 1/25, Osprey 12/25 (Dec 3)');
+for (const id of ['br-axion', 'br-xmr', 'br-ppsh', 'br-csg35']) {
+  const card = byId.get(id);
+  assert(card && card.confidence === 'Emerging' && card.placement === 'alternative' && card.modeUnlabeled === true && card.evidenceTags.includes('PRO'), `${id}: Emerging, mode-unverified PRO alternative (Dec 3)`);
+  assert(card.builds.every(build => build.evidenceType === 'PRO' && build.mode === 'unverified' && build.date >= '2026-12-02'), `${id}: post-patch pro builds only, mode unverified`);
+}
+assert(byId.get('br-axion').summary.startsWith('FAST SIGNAL') && byId.get('br-axion').observed.sourceIds.includes('kitted-axion-dec3'), 'Axion card shows the fast signal (Dec 3)');
 assert(striga.builds.slice(0, 2).every(build => build.evidenceType === 'PRO' && build.complete === true), 'Striga pro builds lead the tabs');
 assert(striga.builds.find(build => build.id === 'striga-shifty').mode.startsWith('Resurgence'), 'Shifty build keeps its Resurgence event label');
 const buildOrder = {
@@ -143,6 +149,10 @@ const buildOrder = {
   'br-iso': ['iso-jboned', 'iso-biffle', 'iso-codmunity'],
   'br-han': ['han-metaphor', 'han-hisoka-partial', 'han-codmunity'],
   'br-striga': ['striga-almond', 'striga-shifty', 'striga-codmunity'],
+  'br-axion': ['axion-shifty', 'axion-fifakill'],
+  'br-xmr': ['xmr-anziety'],
+  'br-ppsh': ['ppsh-dongy', 'ppsh-shifty'],
+  'br-csg35': ['csg-anziety', 'csg-anziety-2'],
   'br-cronen': ['cronen-spam'],
   'br-squall': ['squall-huskerrs'],
   'br-voyak': [],
@@ -164,6 +174,13 @@ const buildSlots = {
   'striga-almond': ['Barrel:GW Sender 500', 'Muzzle:FTAC Silent Recon', 'Optic:Slimline Elite', 'Stock:Wire Stock', 'Magazine:50 Round Drum Mag'],
   'striga-shifty': ['Barrel:GW Sender 500', 'Muzzle:FTAC Silent Recon', 'Optic:Slimline Elite', 'Rear Grip:Matuzek 532-L Grip', 'Magazine:50 Round Drum Mag'],
   'striga-codmunity': ['Muzzle:Full Port Comp', 'Barrel:GW Sender 500', 'Magazine:50 Round Drum Mag', 'Rear Grip:Matuzek 532-L Grip', 'Stock:Wire Stock'],
+  'axion-shifty': ['Barrel:SA DMN-L 30"', 'Muzzle:FSS IS300', 'Underbarrel:FSS Fireline Grip', 'Optic:Locus PX3 Canted', 'Magazine:40 Round Mag'],
+  'axion-fifakill': ['Barrel:Cronen DC-Forge 40', 'Muzzle:FSS IS300', 'Underbarrel:FSS Fireline Grip', 'Optic:Locus PX3 Canted', 'Magazine:100 Round Drum'],
+  'xmr-anziety': ['Barrel:EXP Raid Tac 18.5"', 'Muzzle:EXP Undertow Gen. 2', 'Optic:Locus PX3 Canted', 'Rear Grip:Schlager Attack-7 Grip', 'Magazine:50 Round Drum Mag'],
+  'ppsh-dongy': ['Barrel:Hanbit RDR-Tiger 5… (name cut off in screenshot)', 'Muzzle:FTAC Silent Recon', 'Laser:Schlager Visiv-5', 'Stock:MT-L5 Jinhwa', 'Magazine:53 Round Mag'],
+  'ppsh-shifty': ['Barrel:Hanbit Chimmuk-Int… (name cut off in screenshot)', 'Laser:XRK Clutch-LS', 'Stock:Hanbit RDW7-F', 'Ammunition:7.62 Tokarev High… (name cut off in screenshot)', 'Magazine:53 Round Mag'],
+  'csg-anziety': ['Laser:Corio 4DV-3', 'Stock:Rash-90 Heavy Stock', 'Rear Grip:Matuzek Fire-Pro', 'Underbarrel:IV-M Hand Stop', 'Magazine:40 Round Mag'],
+  'csg-anziety-2': ['Laser:Corio 4DV-3', 'Stock:XRK Slight Stock', 'Rear Grip:Sakin Contour-… (name cut off in screenshot)', 'Underbarrel:IV-M Hand Stop', 'Magazine:40 Round Mag'],
   'cronen-spam': ['Barrel:IO-556 TAC 18"', 'Muzzle:FSS IS300 Heavy Silencer', 'Optic:Locus PX3 Canted Rifle Scope', 'Magazine:60 Round Mag', 'Ammunition:5.56 NATO High Velocity'],
   'squall-huskerrs': ['Optic:Locus PX3 Canted Rifle Scope', 'Muzzle:FSS IS300 Heavy Silencer', 'Barrel:IO-556 TAC 18" Long Barrel', 'Magazine:60 Round Mag', 'Ammunition:5.56 NATO High Velocity'],
   'mosin-fifakill': ['Muzzle:FTAC Silent Recon (Heavy Silencer)', 'Barrel:Mosin K025 Barrel (Long Barrel)', 'Laser:XRK Clutch-LS (Dim ADS Laser)', 'Optic:Expedite 308 DR2 (Marksman Scope)', 'Ammunition:7.62x54mmR High Velocity'],
@@ -190,7 +207,8 @@ assert(byId.get('br-iso').sourceIds.includes('codmunity-iso-catalog'), 'Demo Kil
 assert(byId.get('br-han').builds[0].evidenceType === 'PRO' && byId.get('br-han').builds[0].mode.startsWith('BR'), 'Metaphor Han 86 pro build leads (Nov 24)');
 assert(byId.get('br-iso').evidenceTags.includes('CALC') && byId.get('br-iso').evidenceTags.includes('AGG'), 'ISO needs CALC and AGG');
 assert(byId.get('br-striga').evidenceTags.includes('CALC'), 'Striga needs CALC');
-assert(meta.changelog[0].date === 'Dec 2, 2026 · afternoon ET' && meta.changelog[0].title.startsWith('Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL'), 'Dec 2 Season 1 Reloaded entry must lead');
+assert(meta.changelog[0].date === 'Dec 3, 2026 · morning ET' && meta.changelog[0].title.startsWith('Axion fast signal'), 'Dec 3 Axion fast-signal entry must lead');
+assert(meta.changelog.some(entry => entry.date === 'Dec 2, 2026 · afternoon ET' && entry.title.startsWith('Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL')), 'Dec 2 Season 1 Reloaded entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 30, 2026 · morning ET' && entry.title === 'VEL 46 takes the close-range pick'), 'Nov 30 morning VEL entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 28, 2026 · morning ET' && entry.title === 'ISO Nightshade back to the close-range pick'), 'Nov 28 ISO entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 27, 2026 · morning ET' && entry.title === 'VEL 46 retakes the close-range pick; Squall users move to the Osprey'), 'Nov 27 VEL entry must remain');
