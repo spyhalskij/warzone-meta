@@ -115,15 +115,15 @@ for (const mode of ['br', 'res']) {
   }
 }
 const brRoles = Object.fromEntries(meta.modes.br.roles.map(role => [role.key, role]));
-assert(brRoles.close.pickId === 'br-vel' && brRoles.close.alternativeIds.join() === 'br-ppsh,br-iso,br-csg35', 'BR close group must be VEL (pick, Nov 30) plus PPSh-41, ISO and CSG-35 (Dec 3)');
-assert(brRoles.long.pickId === 'br-cronen' && brRoles.long.alternativeIds.join() === 'br-axion,br-xmr,br-squall', 'Cronen Osprey stays the pick; Axion (fast signal), Patriot XMR and Squall are its alternatives (Dec 3)');
+assert(brRoles.close.pickId === 'br-csg35' && brRoles.close.alternativeIds.join() === 'br-ppsh,br-vel,br-iso', 'BR close group must be CSG-35 (pick, Jack’s Dec 3 call) plus PPSh-41, VEL and ISO');
+assert(brRoles.long.pickId === 'br-axion' && brRoles.long.alternativeIds.join() === 'br-cronen,br-xmr,br-squall', 'Axion is the long-range pick (Jack’s Dec 3 call); Osprey, Patriot XMR and Squall are its alternatives');
 assert(brRoles.support.pickId === 'br-han' && brRoles.support.alternativeIds.length === 0, 'Han stays a pick with no alternatives');
 assert(brRoles.legacy.pickId === 'br-voyak' && brRoles.legacy.alternativeIds.length === 0, 'Voyak stays a pick with no alternatives');
 assert(brRoles.sniper.pickId === 'br-kg7' && brRoles.sniper.alternativeIds.join() === 'br-mosin', 'KG-7 is the BR sniper pick and Mosin is the alternative');
 assert(meta.modes.res.roles.every(role => role.pickId === null && role.alternativeIds.length === 0), 'Resurgence roles stay empty');
 const byId = new Map(meta.modes.br.cards.map(card => [card.id, card]));
 const vel = byId.get('br-vel');
-assert(vel.counterpoint.startsWith('DISAGREEMENT') && vel.sourceIds.includes('hisoka-vod-direct') && vel.sourceIds.includes('swagg-vel-comfort'), 'VEL disagreement and Hisoka/Swagg sources must stay');
+assert(vel.counterpoint.includes('DISAGREEMENT') && vel.counterpoint.startsWith('JACK’S CALL') && vel.sourceIds.includes('hisoka-vod-direct') && vel.sourceIds.includes('swagg-vel-comfort'), 'VEL disagreement and Hisoka/Swagg sources must stay');
 for (const id of ['br-iso']) {
   const card = byId.get(id);
   assert(card.confidence === 'Emerging' && card.placement === 'alternative' && card.modeUnlabeled === true, `${id}: Emerging alternative stays mode-unverified (Nov 30)`);
@@ -134,14 +134,22 @@ for (const id of ['br-iso']) {
 const striga = byId.get('br-striga');
 assert(striga.placement === 'withdrawn' && striga.archived === true && striga.withdrawnOn === '2026-12-03' && striga.counterpoint.startsWith('MOVED OUT DEC 3'), 'Striga moved out of the close alternatives with a dated reason (Dec 3)');
 assert(striga.observed.n === 3 && striga.observed.names.length === 3, 'Striga sample is 3/25 Kitted (Dec 3)');
-assert(vel.confidence === 'Emerging' && vel.placement === 'pick' && vel.modeUnlabeled === true && vel.observed.n === 11 && vel.observed.total === 25 && vel.observed.names.length === 12 && /lists 12 runners/.test(vel.observed.caveat), 'VEL is the Emerging, mode-unverified close pick at 11/25 Kitted CSV, 12 named on its page (Dec 3)');
+assert(vel.confidence === 'Emerging' && vel.placement === 'alternative' && vel.modeUnlabeled === true && vel.observed.n === 11 && vel.observed.total === 25 && vel.observed.names.length === 12 && /lists 12 runners/.test(vel.observed.caveat), 'VEL is the Emerging, mode-unverified close alternative at 11/25 Kitted CSV, 12 named on its page (Dec 3 afternoon)');
+assert(vel.whenToPick && vel.whenToPick.includes('11/25'), 'VEL alternative needs a when-to-pick line that keeps the Kitted lead');
 assert(byId.get('br-squall').confidence === 'Testing' && byId.get('br-squall').observed.n === 1 && byId.get('br-cronen').observed.n === 12 && byId.get('br-cronen').observed.total === 25, 'Squall Testing 1/25, Osprey 12/25 (Dec 3)');
-for (const id of ['br-axion', 'br-xmr', 'br-ppsh', 'br-csg35']) {
+for (const id of ['br-xmr', 'br-ppsh']) {
   const card = byId.get(id);
   assert(card && card.confidence === 'Emerging' && card.placement === 'alternative' && card.modeUnlabeled === true && card.evidenceTags.includes('PRO'), `${id}: Emerging, mode-unverified PRO alternative (Dec 3)`);
   assert(card.builds.every(build => build.evidenceType === 'PRO' && build.mode === 'unverified' && build.date >= '2026-12-02'), `${id}: post-patch pro builds only, mode unverified`);
 }
-assert(byId.get('br-axion').summary.startsWith('FAST SIGNAL') && byId.get('br-axion').observed.sourceIds.includes('kitted-axion-dec3'), 'Axion card shows the fast signal (Dec 3)');
+for (const id of ['br-axion', 'br-csg35']) {
+  const card = byId.get(id);
+  assert(card && card.confidence === 'Emerging' && card.placement === 'pick' && card.modeUnlabeled === true && card.evidenceTags.includes('PRO'), `${id}: Emerging, mode-unverified PRO pick (Jack’s Dec 3 call)`);
+  assert(card.builds.every(build => build.evidenceType === 'PRO' && build.mode === 'unverified' && build.date >= '2026-12-02'), `${id}: post-patch pro builds only, mode unverified`);
+  assert(card.summary.startsWith('Jack’s pick'), `${id}: summary must name Jack’s call`);
+}
+assert(byId.get('br-axion').observed.sourceIds.includes('kitted-axion-dec3') && byId.get('br-axion').builds[0].id === 'axion-fifakill', 'Axion Build 1 is FifaKill; Kitted Dec 3 citation stays');
+assert(byId.get('br-cronen').placement === 'alternative' && byId.get('br-cronen').whenToPick.includes('12/25') && byId.get('br-cronen').counterpoint.includes('PATCH DEC 2'), 'Osprey moves to an alternative and keeps the Dec 2 nerf');
 assert(striga.builds.slice(0, 2).every(build => build.evidenceType === 'PRO' && build.complete === true), 'Striga pro builds lead the tabs');
 assert(striga.builds.find(build => build.id === 'striga-shifty').mode.startsWith('Resurgence'), 'Shifty build keeps its Resurgence event label');
 const buildOrder = {
@@ -149,7 +157,7 @@ const buildOrder = {
   'br-iso': ['iso-jboned', 'iso-biffle', 'iso-codmunity'],
   'br-han': ['han-metaphor', 'han-hisoka-partial', 'han-codmunity'],
   'br-striga': ['striga-almond', 'striga-shifty', 'striga-codmunity'],
-  'br-axion': ['axion-shifty', 'axion-fifakill'],
+  'br-axion': ['axion-fifakill', 'axion-shifty'],
   'br-xmr': ['xmr-anziety'],
   'br-ppsh': ['ppsh-dongy', 'ppsh-shifty'],
   'br-csg35': ['csg-anziety', 'csg-anziety-2'],
@@ -207,7 +215,8 @@ assert(byId.get('br-iso').sourceIds.includes('codmunity-iso-catalog'), 'Demo Kil
 assert(byId.get('br-han').builds[0].evidenceType === 'PRO' && byId.get('br-han').builds[0].mode.startsWith('BR'), 'Metaphor Han 86 pro build leads (Nov 24)');
 assert(byId.get('br-iso').evidenceTags.includes('CALC') && byId.get('br-iso').evidenceTags.includes('AGG'), 'ISO needs CALC and AGG');
 assert(byId.get('br-striga').evidenceTags.includes('CALC'), 'Striga needs CALC');
-assert(meta.changelog[0].date === 'Dec 3, 2026 · morning ET' && meta.changelog[0].title.startsWith('Axion fast signal'), 'Dec 3 Axion fast-signal entry must lead');
+assert(meta.changelog[0].date === 'Dec 3, 2026 · afternoon ET' && meta.changelog[0].title.startsWith('Jack’s call'), 'Dec 3 afternoon Jack’s-call entry must lead');
+assert(meta.changelog.some(entry => entry.date === 'Dec 3, 2026 · morning ET' && entry.title.startsWith('Axion fast signal')), 'Dec 3 morning Axion fast-signal entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Dec 2, 2026 · afternoon ET' && entry.title.startsWith('Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL')), 'Dec 2 Season 1 Reloaded entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 30, 2026 · morning ET' && entry.title === 'VEL 46 takes the close-range pick'), 'Nov 30 morning VEL entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Nov 28, 2026 · morning ET' && entry.title === 'ISO Nightshade back to the close-range pick'), 'Nov 28 ISO entry must remain');
