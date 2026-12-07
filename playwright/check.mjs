@@ -32,7 +32,7 @@ assert.equal(await page.locator('#br-close .pick-card').getAttribute('id'), 'br-
 assert.equal(await page.locator('#br-close .alt-row').count(), 3);
 assert.equal(await page.locator('#br-vel .card-summary').innerText(), meta.modes.br.cards.find(card => card.id === 'br-vel').summary);
 assert.equal(await page.locator('#br-vel .confidence').innerText(), 'Emerging');
-assert.match(await page.locator('#br-vel').innerText(), /Still the most-run close gun on Kitted/);
+assert.match(await page.locator('#br-vel').innerText(), /Second on Kitted’s close list behind the CSG-35/);
 assert.equal(await page.locator('#br-iso [role="tab"]').count(), 3);
 assert.equal(await page.locator('#br-iso .build-panel.is-selected .attachment-list li').count(), 5);
 assert.equal(await page.locator('#br-striga').count(), 0);
