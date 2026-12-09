@@ -134,8 +134,8 @@ for (const id of ['br-iso']) {
 const striga = byId.get('br-striga');
 assert(striga.placement === 'withdrawn' && striga.archived === true && striga.withdrawnOn === '2026-12-03' && striga.counterpoint.startsWith('MOVED OUT DEC 3'), 'Striga moved out of the close alternatives with a dated reason (Dec 3)');
 assert(striga.observed.n === 3 && striga.observed.names.length === 3, 'Striga sample is 3/25 Kitted (Dec 3)');
-assert(vel.confidence === 'Emerging' && vel.placement === 'alternative' && vel.modeUnlabeled === true && vel.observed.n === 7 && vel.observed.total === 25 && vel.observed.names.length === 7, 'VEL is the Emerging, mode-unverified close alternative at 7/25 Kitted CSV (Dec 8)');
-assert(vel.whenToPick && vel.whenToPick.includes('7/25'), 'VEL alternative needs a when-to-pick line that keeps the Kitted lead');
+assert(vel.confidence === 'Emerging' && vel.placement === 'alternative' && vel.modeUnlabeled === true && vel.observed.n === 6 && vel.observed.total === 25 && vel.observed.names.length === 6, 'VEL is the Emerging, mode-unverified close alternative at 6/25 Kitted CSV (Dec 9)');
+assert(vel.whenToPick && vel.whenToPick.includes('6/25'), 'VEL alternative needs a when-to-pick line that keeps the Kitted lead');
 assert(byId.get('br-squall').confidence === 'Testing' && byId.get('br-squall').observed.n === 1 && byId.get('br-cronen').observed.n === 7 && byId.get('br-cronen').observed.total === 25, 'Squall Testing 1/25, Osprey 7/25 (Dec 8)');
 for (const id of ['br-xmr', 'br-ppsh']) {
   const card = byId.get(id);
@@ -160,7 +160,7 @@ const buildOrder = {
   'br-axion': ['axion-fifakill', 'axion-shifty'],
   'br-xmr': ['xmr-anziety'],
   'br-ppsh': ['ppsh-dongy', 'ppsh-shifty'],
-  'br-csg35': ['csg-anziety', 'csg-anziety-2'],
+  'br-csg35': ['csg-anziety', 'csg-anziety-2', 'csg-gabekuun'],
   'br-cronen': ['cronen-spam'],
   'br-squall': ['squall-huskerrs'],
   'br-voyak': [],
@@ -189,6 +189,7 @@ const buildSlots = {
   'ppsh-shifty': ['Barrel:Hanbit Chimmuk-Int… (name cut off in screenshot)', 'Laser:XRK Clutch-LS', 'Stock:Hanbit RDW7-F', 'Ammunition:7.62 Tokarev High… (name cut off in screenshot)', 'Magazine:53 Round Mag'],
   'csg-anziety': ['Laser:Corio 4DV-3', 'Stock:Rash-90 Heavy Stock', 'Rear Grip:Matuzek Fire-Pro', 'Underbarrel:IV-M Hand Stop', 'Magazine:40 Round Mag'],
   'csg-anziety-2': ['Laser:Corio 4DV-3', 'Stock:XRK Slight Stock', 'Rear Grip:Sakin Contour-… (name cut off in screenshot)', 'Underbarrel:IV-M Hand Stop', 'Magazine:40 Round Mag'],
+  'csg-gabekuun': ['Muzzle:EXP Forage-Hvy', 'Underbarrel:IV-M Hand Stop', 'Stock:XRK Slight Stock', 'Magazine:40 Round Mag', 'Ammunition:9mm Parabellum High Velocity'],
   'cronen-spam': ['Barrel:IO-556 TAC 18"', 'Muzzle:FSS IS300 Heavy Silencer', 'Optic:Locus PX3 Canted Rifle Scope', 'Magazine:60 Round Mag', 'Ammunition:5.56 NATO High Velocity'],
   'squall-huskerrs': ['Optic:Locus PX3 Canted Rifle Scope', 'Muzzle:FSS IS300 Heavy Silencer', 'Barrel:IO-556 TAC 18" Long Barrel', 'Magazine:60 Round Mag', 'Ammunition:5.56 NATO High Velocity'],
   'mosin-fifakill': ['Muzzle:FTAC Silent Recon (Heavy Silencer)', 'Barrel:Mosin K025 Barrel (Long Barrel)', 'Laser:XRK Clutch-LS (Dim ADS Laser)', 'Optic:Expedite 308 DR2 (Marksman Scope)', 'Ammunition:7.62x54mmR High Velocity'],
@@ -215,12 +216,14 @@ assert(byId.get('br-iso').sourceIds.includes('codmunity-iso-catalog'), 'Demo Kil
 assert(byId.get('br-han').builds[0].evidenceType === 'PRO' && byId.get('br-han').builds[0].mode.startsWith('BR'), 'Metaphor Han 86 pro build leads (Nov 24)');
 assert(byId.get('br-iso').evidenceTags.includes('CALC') && byId.get('br-iso').evidenceTags.includes('AGG'), 'ISO needs CALC and AGG');
 assert(byId.get('br-striga').evidenceTags.includes('CALC'), 'Striga needs CALC');
-assert(meta.changelog[0].date === 'Dec 8, 2026 · morning ET' && meta.changelog[0].title.startsWith('Kitted: PPSh-41 jumps to 7/25'), 'Dec 8 Kitted entry must lead');
-assert(meta.changelog[1].date === 'Dec 7, 2026 · morning ET' && meta.changelog[1].title.startsWith('Kitted: CSG-35 jumps to 7/24'), 'Dec 7 Kitted entry must follow');
-assert(byId.get('br-ppsh').observed.n === 7 && byId.get('br-ppsh').observed.total === 25, 'PPSh-41 alternative at 7/25 Kitted (Dec 8)');
-assert(byId.get('br-csg35').observed.n === 5 && byId.get('br-csg35').observed.total === 25 && byId.get('br-csg35').placement === 'pick', 'CSG-35 pick at 5/25 Kitted (Dec 8)');
-assert(meta.changelog[2].date === 'Dec 6, 2026 · morning ET' && meta.changelog[3].date === 'Dec 4, 2026 · morning ET' && meta.changelog[3].title.startsWith('Kitted catches up'), 'Dec 4 Kitted entry must follow');
-assert(meta.changelog[4].date === 'Dec 3, 2026 · afternoon ET' && meta.changelog[4].title.startsWith('Jack’s call'), 'Dec 3 afternoon Jack’s-call entry must follow');
+assert(meta.changelog[0].date === 'Dec 9, 2026 · morning ET' && meta.changelog[0].title.startsWith('Kitted: CSG-35 back on top'), 'Dec 9 Kitted entry must lead');
+assert(meta.changelog[1].date === 'Dec 8, 2026 · morning ET' && meta.changelog[1].title.startsWith('Kitted: PPSh-41 jumps to 7/25'), 'Dec 8 Kitted entry must follow');
+assert(meta.changelog[2].date === 'Dec 7, 2026 · morning ET' && meta.changelog[2].title.startsWith('Kitted: CSG-35 jumps to 7/24'), 'Dec 7 Kitted entry must follow');
+assert(byId.get('br-ppsh').observed.n === 5 && byId.get('br-ppsh').observed.total === 25, 'PPSh-41 alternative at 5/25 Kitted (Dec 9)');
+assert(byId.get('br-csg35').builds[2].id === 'csg-gabekuun' && byId.get('br-csg35').builds[2].date === '2026-12-08', 'GabeKuun silenced CSG-35 is Build 3 (Dec 9 consensus shift)');
+assert(byId.get('br-csg35').observed.n === 7 && byId.get('br-csg35').observed.total === 25 && byId.get('br-csg35').placement === 'pick', 'CSG-35 pick at 7/25 Kitted (Dec 9)');
+assert(meta.changelog[3].date === 'Dec 6, 2026 · morning ET' && meta.changelog[4].date === 'Dec 4, 2026 · morning ET' && meta.changelog[4].title.startsWith('Kitted catches up'), 'Dec 4 Kitted entry must follow');
+assert(meta.changelog[5].date === 'Dec 3, 2026 · afternoon ET' && meta.changelog[5].title.startsWith('Jack’s call'), 'Dec 3 afternoon Jack’s-call entry must follow');
 assert(byId.get('br-csg35').test?.kind === 'CALC' && byId.get('br-csg35').test.sourceIds.includes('codmunity-ttk-dec2'), 'CSG-35 carries the post-patch CODMunity calculator result (Dec 6)');
 assert(meta.changelog.some(entry => entry.date === 'Dec 3, 2026 · morning ET' && entry.title.startsWith('Axion fast signal')), 'Dec 3 morning Axion fast-signal entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Dec 2, 2026 · afternoon ET' && entry.title.startsWith('Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL')), 'Dec 2 Season 1 Reloaded entry must remain');
