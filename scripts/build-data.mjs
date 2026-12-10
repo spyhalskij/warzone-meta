@@ -160,7 +160,7 @@ const buildOrder = {
   'br-axion': ['axion-fifakill', 'axion-shifty'],
   'br-xmr': ['xmr-anziety'],
   'br-ppsh': ['ppsh-dongy', 'ppsh-shifty'],
-  'br-csg35': ['csg-anziety', 'csg-anziety-2', 'csg-gabekuun'],
+  'br-csg35': ['csg-gabekuun', 'csg-anziety', 'csg-anziety-2'], // Dec 10: Build 1 = most recommended (Jack)
   'br-cronen': ['cronen-spam'],
   'br-squall': ['squall-huskerrs'],
   'br-voyak': [],
@@ -216,14 +216,15 @@ assert(byId.get('br-iso').sourceIds.includes('codmunity-iso-catalog'), 'Demo Kil
 assert(byId.get('br-han').builds[0].evidenceType === 'PRO' && byId.get('br-han').builds[0].mode.startsWith('BR'), 'Metaphor Han 86 pro build leads (Nov 24)');
 assert(byId.get('br-iso').evidenceTags.includes('CALC') && byId.get('br-iso').evidenceTags.includes('AGG'), 'ISO needs CALC and AGG');
 assert(byId.get('br-striga').evidenceTags.includes('CALC'), 'Striga needs CALC');
-assert(meta.changelog[0].date === 'Dec 9, 2026 · morning ET' && meta.changelog[0].title.startsWith('Kitted: CSG-35 back on top'), 'Dec 9 Kitted entry must lead');
-assert(meta.changelog[1].date === 'Dec 8, 2026 · morning ET' && meta.changelog[1].title.startsWith('Kitted: PPSh-41 jumps to 7/25'), 'Dec 8 Kitted entry must follow');
-assert(meta.changelog[2].date === 'Dec 7, 2026 · morning ET' && meta.changelog[2].title.startsWith('Kitted: CSG-35 jumps to 7/24'), 'Dec 7 Kitted entry must follow');
+assert(meta.changelog[0].date === 'Dec 10, 2026 · morning ET' && meta.changelog[0].title.startsWith('Build tabs ordered by recommendation'), 'Dec 10 build-order entry must lead');
+assert(meta.changelog[1].date === 'Dec 9, 2026 · morning ET' && meta.changelog[1].title.startsWith('Kitted: CSG-35 back on top'), 'Dec 9 Kitted entry must follow');
+assert(meta.changelog[2].date === 'Dec 8, 2026 · morning ET' && meta.changelog[2].title.startsWith('Kitted: PPSh-41 jumps to 7/25'), 'Dec 8 Kitted entry must follow');
+assert(meta.changelog[3].date === 'Dec 7, 2026 · morning ET' && meta.changelog[3].title.startsWith('Kitted: CSG-35 jumps to 7/24'), 'Dec 7 Kitted entry must follow');
 assert(byId.get('br-ppsh').observed.n === 5 && byId.get('br-ppsh').observed.total === 25, 'PPSh-41 alternative at 5/25 Kitted (Dec 9)');
-assert(byId.get('br-csg35').builds[2].id === 'csg-gabekuun' && byId.get('br-csg35').builds[2].date === '2026-12-08', 'GabeKuun silenced CSG-35 is Build 3 (Dec 9 consensus shift)');
+assert(byId.get('br-csg35').builds[0].id === 'csg-gabekuun' && byId.get('br-csg35').builds[0].date === '2026-12-08' && byId.get('br-csg35').builds[1].id === 'csg-anziety', 'GabeKuun silenced CSG-35 is Build 1, Anziety/Shifty Build 2 (Dec 10: Build 1 = most recommended)');
 assert(byId.get('br-csg35').observed.n === 7 && byId.get('br-csg35').observed.total === 25 && byId.get('br-csg35').placement === 'pick', 'CSG-35 pick at 7/25 Kitted (Dec 9)');
-assert(meta.changelog[3].date === 'Dec 6, 2026 · morning ET' && meta.changelog[4].date === 'Dec 4, 2026 · morning ET' && meta.changelog[4].title.startsWith('Kitted catches up'), 'Dec 4 Kitted entry must follow');
-assert(meta.changelog[5].date === 'Dec 3, 2026 · afternoon ET' && meta.changelog[5].title.startsWith('Jack’s call'), 'Dec 3 afternoon Jack’s-call entry must follow');
+assert(meta.changelog[4].date === 'Dec 6, 2026 · morning ET' && meta.changelog[5].date === 'Dec 4, 2026 · morning ET' && meta.changelog[5].title.startsWith('Kitted catches up'), 'Dec 4 Kitted entry must follow');
+assert(meta.changelog[6].date === 'Dec 3, 2026 · afternoon ET' && meta.changelog[6].title.startsWith('Jack’s call'), 'Dec 3 afternoon Jack’s-call entry must follow');
 assert(byId.get('br-csg35').test?.kind === 'CALC' && byId.get('br-csg35').test.sourceIds.includes('codmunity-ttk-dec2'), 'CSG-35 carries the post-patch CODMunity calculator result (Dec 6)');
 assert(meta.changelog.some(entry => entry.date === 'Dec 3, 2026 · morning ET' && entry.title.startsWith('Axion fast signal')), 'Dec 3 morning Axion fast-signal entry must remain');
 assert(meta.changelog.some(entry => entry.date === 'Dec 2, 2026 · afternoon ET' && entry.title.startsWith('Season 1 Reloaded nerfs the Osprey, ISO, Striga and VEL')), 'Dec 2 Season 1 Reloaded entry must remain');
@@ -241,8 +242,8 @@ assert(meta.changelog.some(entry => entry.date === 'Nov 10, 2026 · morning ET' 
 assert(meta.changelog.find(entry => entry.date === 'Nov 7, 2026 · late morning ET')?.text === 'KG-7 Vulcan named BR long-range sniper pick (Testing); Mosin moved to alternative for medium-range quick-scoping.', 'KG-7 changelog line must remain');
 const mosinEntry = meta.changelog.find(entry => entry.text === "Mosin-Nagant added to BR Sniper (Testing) from Fifakill's build.");
 assert(mosinEntry && mosinEntry.date === 'Nov 7, 2026 · morning ET', 'Mosin morning changelog entry must remain');
-const buildTabsEntry = meta.changelog.find(entry => /build tabs/i.test(`${entry.title} ${entry.text}`));
-assert(buildTabsEntry && /aggregator builds added where no pro loadout exists/i.test(buildTabsEntry.text), 'build tabs changelog entry must remain');
+const buildTabsEntry = meta.changelog.some(entry => /build tabs/i.test(`${entry.title} ${entry.text}`) && /aggregator builds added where no pro loadout exists/i.test(entry.text));
+assert(buildTabsEntry, 'build tabs changelog entry must remain');
 const mosin = byId.get('br-mosin');
 assert(mosin.placement === 'alternative' && mosin.confidence === 'Testing' && mosin.weapon === 'Mosin-Nagant' && mosin.evidenceTags.join() === 'PRO', 'Mosin stays a Testing PRO alternative');
 assert(mosin.whenToPick === 'Medium-range quick-scoping; marksman rifle, not a long-range sniper.', 'Mosin when-to-pick line drifted');

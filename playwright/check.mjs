@@ -52,8 +52,18 @@ assert.equal(await page.locator('#br-ppsh .confidence').innerText(), 'Emerging')
 assert.match(await page.locator('#br-ppsh').innerText(), /Jack’s #2 close gun/);
 assert.equal(await page.locator('#br-csg35 .confidence').innerText(), 'Emerging');
 assert.match(await page.locator('#br-csg35 .card-summary').innerText(), /^Jack’s pick/);
+// Dec 10: Build 1 = most recommended = silenced GabeKuun build; Anziety/Shifty build is Build 2.
+const csgTabs = page.locator('#br-csg35 [role="tab"]');
+assert.equal(await csgTabs.count(), 3);
+assert.equal(await csgTabs.nth(0).innerText(), 'CSG-35 Build 1');
+assert.equal(await csgTabs.nth(0).getAttribute('aria-selected'), 'true');
+assert.match(await page.locator('#br-csg35 .build-panel.is-selected').innerText(), /EXP Forage-Hvy/);
+assert.match(await page.locator('#br-csg35 .build-panel.is-selected').innerText(), /XRK Slight Stock/);
+assert.match(await page.locator('#br-csg35 .build-panel.is-selected').innerText(), /GabeKuun/);
+await csgTabs.nth(1).click();
 assert.match(await page.locator('#br-csg35 .build-panel.is-selected').innerText(), /Corio 4DV-3/);
 assert.match(await page.locator('#br-csg35 .build-panel.is-selected').innerText(), /Rash-90 Heavy Stock/);
+await csgTabs.nth(0).click();
 assert.equal(await page.locator('#br-xmr .confidence').innerText(), 'Emerging');
 assert.doesNotMatch(await page.locator('#br-iso').innerText(), /No attachments listed/);
 assert.match(await page.locator('#br-iso').innerText(), /If you prefer the Carbon-900 range build/);
