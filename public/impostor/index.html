@@ -2518,7 +2518,11 @@ function host(old){
   }
   function drop(c){if(c.pid&&conns.get(c.pid)===c){conns.delete(c.pid);sync();checkReady();checkVotes()}}
   function recv(c,m){if(!m||typeof m!=="object")return;c.seen=Date.now();
-    if(m.t==="hello")hello(c,m);else if(m.t==="ping")c.send({t:c.pid&&conns.get(c.pid)===c?"pong":"who"});else if(m.t==="act"&&c.pid&&conns.get(c.pid)===c)act(c.pid,m)}
+    if(m.t==="hello")hello(c,m);else if(m.t==="ping")c.send({t:c.pid&&conns.get(c.pid)===c?"pong":"who"});else if(m.t==="act"&&c.pid){
+      if(conns.get(c.pid)!==c){c.send({t:"who"});return}
+      if(m.n){c.send({t:"ack",n:m.n});if((acks.get(c.pid)||0)>=m.n||m.ph!==S.phase)return;acks.set(c.pid,m.n)}
+      act(c.pid,m)}}
+  const acks=new Map();
   for(const u of RELAYS){const rc=new Map();let R;relay(u,S.k,true,(m,f)=>{let c=rc.get(f);if(!c){c={open:true,relay:true,send:m=>R.send(m,f),close(){}};rc.set(f,c)}recv(c,m)}).then(x=>R=x).catch(()=>{})}
   function net(){
     peer=new Peer(PRE+S.code,OPTS);
@@ -2586,18 +2590,19 @@ function player(code){
   const $=i=>document.getElementById(i),cv=app.querySelector("canvas"),msg=t=>$("msg").textContent=t;
   $("nm").value=name;
   $("jn").querySelector("form").onsubmit=e=>{e.preventDefault();name=$("nm").value.trim();if(!name){msg("Type your name first.");return}store.set("ia-name",name);$("nm").blur();awake();msg("Connecting...");joined=true;connect()};
-  const tx=m=>{if(conn&&conn.open)try{conn.send(m);return true}catch{}return false},a=(k,x={})=>tx({t:"act",a:k,...x});
+  const tx=m=>{if(conn&&conn.open)try{conn.send(m);return true}catch{}return false},a=(k,x={})=>{const m={t:"act",a:k,...x};if(k==="draft")return tx(m);m.n=lastN=Math.max(Date.now(),lastN+1);m.ph=V.phase;pend.push(m);if(pend.length===1)tx(m)};
+  let pend=[],lastN=0;setInterval(()=>{if(pend.length&&conn&&conn.open)tx(pend[0])},1200);
   const K=/^[0-9a-f]{24}$/.test(qs.get("k")||"")?qs.get("k"):"";let rl,rn=0,viaRelay=false,gen=0;
   async function byRelay(g){
     trying=Date.now();const url=RELAYS[rn++%RELAYS.length];let R,hi;
-    R=await relay(url,K,false,m=>{if(g===gen&&conn===c)got(m)},()=>{if(g!==gen||(conn&&conn.open&&conn!==c))return;conn=c;R.send({t:"hello",pid,name})});
+    R=await relay(url,K,false,m=>{if(g===gen&&conn===c){if(!viaRelay){viaRelay=true;rn--}got(m)}},()=>{if(g!==gen||(conn&&conn.open&&conn!==c))return;conn=c;R.send({t:"hello",pid,name})});
     const c={open:true,relay:true,send:m=>R.send(m),close(){}};
     if(g!==gen)R.end();else rl=R;
   }
   function connect(){
     const g=++gen;trying=Date.now();conn=null;if(rl){rl.end();rl=null}try{peer&&peer.destroy()}catch{}
-    if(viaRelay&&K){byRelay(g);return}
-    if(K)setTimeout(()=>{if(g===gen&&!(conn&&conn.open)){viaRelay=true;try{peer.destroy()}catch{}byRelay(g)}},5000);
+    if(viaRelay&&K){viaRelay=false;byRelay(g);return}
+    if(K)setTimeout(()=>{if(g===gen&&!(conn&&conn.open)){try{peer.destroy()}catch{}byRelay(g)}},5000);
     const p=peer=new Peer(OPTS);
     p.on("open",()=>{if(p!==peer)return;const c=conn=p.connect(PRE+code,{reliable:true});
       c.on("open",()=>{seen=Date.now();c.send({t:"hello",pid,name})});c.on("data",m=>{if(c===conn)got(m)});c.on("close",()=>{if(c===conn)seen=0})});
@@ -2609,6 +2614,7 @@ function player(code){
     seen=Date.now();$("off").hidden=true;
     if(m.t==="who"&&joined)tx({t:"hello",pid,name});
     if(m.t==="id"){pid=m.pid;store.set("ia-pid",pid)}
+    if(m.t==="ack"){if(pend.length&&pend[0].n===m.n){pend.shift();if(pend.length)tx(pend[0])}return}
     if(m.t==="no"){joined=false;V=null;$("gm").hidden=true;$("jn").hidden=false;msg(m.why)}
     if(m.t==="draft"){remote=m.s;draw()}
     if(m.t==="view"){if(!V||V.key!==m.key){remote=null;if(m.turn===m.me.id&&navigator.vibrate)try{navigator.vibrate(150)}catch{}}
